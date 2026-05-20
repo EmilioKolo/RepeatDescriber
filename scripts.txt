@@ -1,0 +1,16 @@
+# Activate conda environment
+conda activate repeatmasker
+
+# Run RepeatMasker
+RepeatMasker \
+    -s \
+    -species "candida glabrata" \
+    -dir ./cglab_out \
+    ./data/C_glabrata_CBS138_ChrC.fasta
+
+# Generate plots
+python repeatmasker_plots.py \
+    --input ./cglab_out/C_glabrata_CBS138_ChrC.fasta.out \
+    --tbl ./cglab_out/C_glabrata_CBS138_ChrC.fasta.tbl \
+    --outdir ./cglab_out/ --prefix ChrC \
+    --dpi 300

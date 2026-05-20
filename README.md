@@ -6,6 +6,10 @@ External tools
 * Repeatmasker
 Python libraries
 * h5py
+* Numpy
+* Pandas
+* Matplotlib
+* Seaborn
 
 # Quick install and activation
 Create new conda environment, activate it and install h5py and repeatmasker. e.g.:
