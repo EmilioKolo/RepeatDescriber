@@ -19,6 +19,7 @@ Dependencies:
 """
 
 import argparse
+import math
 import os
 import re
 import sys
@@ -531,6 +532,106 @@ def plot_summary_table(df: pd.DataFrame, tbl_stats: dict,
     save(fig, outdir, f"{prefix}_00_summary_table.png", dpi)
 
 
+# ── Plot 10b: Linear sequence map – repetitive & low-complexity regions ──────
+def plot_sequence_map(df: pd.DataFrame, outdir: Path, prefix: str, dpi: int):
+    """
+    Classic RepeatMasker linear map: one horizontal track per sequence,
+    coloured spans drawn for every annotated repeat element at its exact
+    genomic coordinates.  Low-complexity and Simple_repeat elements are
+    rendered on a separate sub-track so they remain visible beneath the
+    other classes.
+    """
+    seqs = sorted(df["query_seq"].unique())
+    n_seqs = len(seqs)
+
+    # Two sub-tracks per sequence: [0] repeats, [1] low-complexity/simple
+    TRACK_H   = 0.30   # height of each sub-track (axes fraction-like units)
+    GAP       = 0.12   # gap between sequences
+    SEQ_BLOCK = TRACK_H * 2 + 0.06  # total height per sequence
+
+    fig_h = max(2.5, n_seqs * (SEQ_BLOCK + GAP) + 1.2)
+    fig, ax = plt.subplots(figsize=(16, fig_h), facecolor="#F7F7F7")
+    ax.set_facecolor("#F7F7F7")
+    ax.spines[["top", "right", "left", "bottom"]].set_visible(False)
+    ax.set_yticks([])
+
+    LOW_CLASSES = {"Simple_repeat", "Low_complexity"}
+
+    y_cursor = fig_h - 1.0  # start near top, step downward
+
+    ytick_pos, ytick_lab = [], []
+
+    for seq in seqs:
+        sub = df[df["query_seq"] == seq]
+        chrom_len = sub["q_end"].max()
+
+        y_repeat  = y_cursor
+        y_lowcomp = y_cursor - TRACK_H - 0.04
+
+        # Grey backbone for both tracks
+        for y in (y_repeat, y_lowcomp):
+            ax.barh(y, chrom_len, left=0, height=TRACK_H * 0.35,
+                    color="#CCCCCC", align="center", zorder=1)
+
+        # Draw each element as a coloured rectangle
+        for _, row in sub.iterrows():
+            cls  = row["broad_class"]
+            col  = color_for(cls)
+            y    = y_lowcomp if cls in LOW_CLASSES else y_repeat
+            ax.barh(y, row["length"], left=row["q_begin"],
+                    height=TRACK_H * 0.90,
+                    color=col, align="center",
+                    linewidth=0, zorder=2, alpha=0.85)
+
+        # Sub-track labels (right side)
+        ax.text(chrom_len * 1.005, y_repeat,   "repeats",      va="center",
+                fontsize=7, color="#555555")
+        ax.text(chrom_len * 1.005, y_lowcomp,  "low-complex",  va="center",
+                fontsize=7, color="#555555")
+
+        # Sequence name (left side)
+        ytick_pos.append((y_repeat + y_lowcomp) / 2)
+        ytick_lab.append(seq)
+
+        # Scale bar (bottom of each sequence block)
+        scale_unit = 10 ** int(math.log10(chrom_len / 5))
+        ax.annotate("", xy=(scale_unit, y_lowcomp - TRACK_H * 0.65),
+                    xytext=(0, y_lowcomp - TRACK_H * 0.65),
+                    arrowprops=dict(arrowstyle="|-|", color="#333333", lw=1.0))
+        ax.text(scale_unit / 2, y_lowcomp - TRACK_H * 0.8,
+                f"{scale_unit:,} bp", ha="center", fontsize=7, color="#333333")
+
+        y_cursor -= SEQ_BLOCK + GAP
+
+    # x-axis
+    x_max = df["q_end"].max()
+    ax.set_xlim(0, x_max * 1.12)
+    ax.set_ylim(y_cursor, fig_h - 0.5)
+    ax.xaxis.set_major_formatter(
+        mticker.FuncFormatter(lambda x, _: f"{int(x):,}"))
+    ax.set_xlabel("Position (bp)", labelpad=6)
+    ax.tick_params(axis="x", labelsize=8)
+
+    # Sequence name labels on left y-axis
+    ax.set_yticks(ytick_pos)
+    ax.set_yticklabels(ytick_lab, fontsize=9, fontweight="bold")
+    ax.yaxis.set_tick_params(length=0)
+
+    # Legend
+    all_classes = df["broad_class"].unique()
+    handles = [mpatches.Patch(color=color_for(c), label=c) for c in
+               sorted(all_classes, key=lambda c: df.groupby("broad_class")["length"]
+                      .sum().get(c, 0), reverse=True)]
+    ax.legend(handles=handles, title="Class", loc="upper right",
+              bbox_to_anchor=(1.0, 1.01), frameon=True, fontsize=8,
+              ncol=max(1, len(handles) // 7 + 1))
+
+    ax.set_title(f"{prefix} – Linear repeat map (full sequence length)",
+                 fontsize=13, pad=12)
+    fig.tight_layout()
+    save(fig, outdir, f"{prefix}_10_linear_sequence_map.png", dpi)
+
+
 # ═══════════════════════════════════════════════════════════════════════════
 # 3. MAIN
 # ═══════════════════════════════════════════════════════════════════════════
@@ -575,6 +676,7 @@ def main():
     plot_strand_bias(df, outdir, args.prefix, args.dpi)
     plot_score_vs_divergence(df, outdir, args.prefix, args.dpi)
     plot_family_divergence_heatmap(df, outdir, args.prefix, args.dpi, top_n=args.top_n)
+    plot_sequence_map(df, outdir, args.prefix, args.dpi)
 
     print(f"\n[DONE] All plots saved to: {outdir}/")
     print("       Files prefixed with numbers reflect recommended viewing order.")
