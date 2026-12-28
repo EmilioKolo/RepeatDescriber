@@ -1,0 +1,2516 @@
+## RepeatMasker version 4.2.3 , sensitive mode
+## run with rmblastn version 2.14.1+
+## RM Library: CONS-Dfam_3.9
+## Total Sequences: 1
+## Total Length: 594526
+## Total NonMask ( excluding >20bp runs of N/X bases ): 593544
+## Total NonSub ( excluding all non ACGT bases ):593526
+## Batch Overlap Boundaries
+##   ChrC_C_glabrata_CBS138  55865, 53866, 109731, 107732, 163597, 161598, 217463, 215464, 271329, 269330, 325195, 323196, 379061, 377062, 432927, 430928, 486793, 484794, 540659, 538660
+## RAW Annotations:
+23 3.67 0.00 0.00 ChrC_C_glabrata_CBS138 542 569 (593957) (C)n#Simple_repeat 1 28 (0) m_b1s252i0
+
+  ChrC_C_glabra        542 CCCCCCCCCACCCCCCCCCCCCCCCCCC 569
+                                    v                  
+  (C)n#Simple_r          1 CCCCCCCCCCCCCCCCCCCCCCCCCCCC 28
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/1)
+Gap_init rate = 0.00 (0 / 27), avg. gap size = 0.0 (0 / 0)
+
+31 0.00 0.00 0.00 ChrC_C_glabrata_CBS138 692 720 (593806) (C)n#Simple_repeat 1 29 (0) c_b1s251i0
+
+  ChrC_C_glabra        692 CCCCCCCCCCCCCCCCCCCCCCCCCCCCC 720
+                                                        
+  (C)n#Simple_r          1 CCCCCCCCCCCCCCCCCCCCCCCCCCCCC 29
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.00 (0 / 28), avg. gap size = 0.0 (0 / 0)
+
+30 20.03 0.00 0.00 ChrC_C_glabrata_CBS138 845 902 (593624) (C)n#Simple_repeat 1 58 (0) m_b1s252i1
+
+  ChrC_C_glabra        845 CCCCCAGCACCCCCCCCCCCCCCCACAGCACCCAGACCCCCCCCCCCCCC 894
+                                vv v               v vv v   vvv              
+  (C)n#Simple_r          1 CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC 50
+
+  ChrC_C_glabra        895 CCCCCCCC 902
+                                   
+  (C)n#Simple_r         51 CCCCCCCC 58
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/10)
+Gap_init rate = 0.00 (0 / 57), avg. gap size = 0.0 (0 / 0)
+
+13 12.12 0.00 3.57 ChrC_C_glabrata_CBS138 6247 6275 (588251) (AAAGA)n#Simple_repeat 1 28 (0) m_b1s252i2
+
+  ChrC_C_glabra       6247 AAACAATAAAAAAAGGAAAGAAAAGAAAA 6275
+                              v  -  i     i             
+  (AAAGA)n#Simp          1 AAAGAA-AAGAAAAGAAAAGAAAAGAAAA 28
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (2/1)
+Gap_init rate = 0.04 (1 / 28), avg. gap size = 1.00 (1 / 1)
+
+12 24.47 3.51 3.51 ChrC_C_glabrata_CBS138 6921 6977 (587549) (TTTTTC)n#Simple_repeat 1 57 (0) m_b1s252i3
+
+  ChrC_C_glabra       6921 TTTTCCTATTTTATATTTTATGAGTCAATTTCAGTTT-GTTTT-TTTTTC 6968
+                               i  -    v -    v vvv  vv    vv   -v    -      
+  (TTTTTC)n#Sim          1 TTTTTCT-TTTTCT-TTTTCTTTTTCTTTTTCTTTTTCTTTTTCTTTTTC 48
+
+  ChrC_C_glabra       6969 TTTTTCTTT 6977
+                                    
+  (TTTTTC)n#Sim         49 TTTTTCTTT 57
+
+Matrix = Unknown
+Transitions / transversions = 0.10 (1/10)
+Gap_init rate = 0.07 (4 / 56), avg. gap size = 1.00 (4 / 4)
+
+12 35.17 0.00 0.00 ChrC_C_glabrata_CBS138 6927 6983 (587543) (TATTT)n#Simple_repeat 1 57 (0) m_b1s252i4
+
+  ChrC_C_glabra       6927 TATTTTATATTTTATGAGTCAATTTCAGTTTGTTTTTTTTTCTTTTTCTT 6976
+                                   v  v v v v iv    i v   i    v    v    vi  
+  (TATTT)n#Simp          1 TATTTTATTTTATTTTATTTTATTTTATTTTATTTTATTTTATTTTATTT 50
+
+  ChrC_C_glabra       6977 TCCTTTA 6983
+                            vi    
+  (TATTT)n#Simp         51 TATTTTA 57
+
+Matrix = Unknown
+Transitions / transversions = 0.45 (5/11)
+Gap_init rate = 0.00 (0 / 56), avg. gap size = 0.0 (0 / 0)
+
+33 21.08 0.00 0.00 ChrC_C_glabrata_CBS138 7518 7580 (586946) (T)n#Simple_repeat 1 63 (0) m_b1s252i5
+
+  ChrC_C_glabra       7518 TTCTTTTTCTTTCTTTTCTTTCTTTTATTTCTTTCCTTTCTTTTTTTTTT 7567
+                             i     i   i    i   i    v   i   ii   i          
+  (T)n#Simple_r          1 TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT 50
+
+  ChrC_C_glabra       7568 TTCTTTTTTTTTT 7580
+                             i          
+  (T)n#Simple_r         51 TTTTTTTTTTTTT 63
+
+Matrix = Unknown
+Transitions / transversions = 10.00 (10/1)
+Gap_init rate = 0.00 (0 / 62), avg. gap size = 0.0 (0 / 0)
+
+20 10.73 0.00 0.00 ChrC_C_glabrata_CBS138 8416 8445 (586081) (AT)n#Simple_repeat 1 30 (0) m_b1s252i6
+
+  ChrC_C_glabra       8416 ATAAATGTAAATATATATATATATATATAT 8445
+                              v  i  v                    
+  (AT)n#Simple_          1 ATATATATATATATATATATATATATATAT 30
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (1/2)
+Gap_init rate = 0.00 (0 / 29), avg. gap size = 0.0 (0 / 0)
+
+13 17.64 0.00 3.03 ChrC_C_glabrata_CBS138 10645 10678 (583848) (GAAAA)n#Simple_repeat 1 33 (0) m_b1s252i7
+
+  ChrC_C_glabra      10645 GATAAAAAAAGAAAAGAAGACAAAAAAAATAGAA 10678
+                             v  i            i v    i   -    
+  (GAAAA)n#Simp          1 GAAAAGAAAAGAAAAGAAAAGAAAAGAAA-AGAA 33
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.03 (1 / 33), avg. gap size = 1.00 (1 / 1)
+
+14 29.72 0.00 0.00 ChrC_C_glabrata_CBS138 23242 23290 (571236) (AAGATG)n#Simple_repeat 1 49 (0) m_b1s252i8
+
+  ChrC_C_glabra      23242 AAGAAGATGATAAAGAGGAAGACAAAGAAGAGGAAGGCGATGATGATGA 23290
+                               v  v   i    v     ii    v  i  v iv     v     
+  (AAGATG)n#Sim          1 AAGATGAAGATGAAGATGAAGATGAAGATGAAGATGAAGATGAAGATGA 49
+
+Matrix = Unknown
+Transitions / transversions = 0.71 (5/7)
+Gap_init rate = 0.00 (0 / 48), avg. gap size = 0.0 (0 / 0)
+
+12 12.09 0.00 6.90 ChrC_C_glabrata_CBS138 36855 36885 (557641) (AAAAC)n#Simple_repeat 1 29 (0) m_b1s252i9
+
+  ChrC_C_glabra      36855 AAAAAAAAACAAAAATCACAACACAACAAAA 36885
+                               v     -    -  v    v       
+  (AAAAC)n#Simp          1 AAAACAAAAC-AAAA-CAAAACAAAACAAAA 29
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/3)
+Gap_init rate = 0.07 (2 / 30), avg. gap size = 1.00 (2 / 2)
+
+15 23.32 1.32 8.45 ChrC_C_glabrata_CBS138 43057 43132 (551394) (AATGA)n#Simple_repeat 1 71 (0) m_b1s252i10
+
+  ChrC_C_glabra      43057 AATGAAATATAAATGAAAAATGATGGTGACTAGAAAAAAAATGAAAT-AA 43105
+                                   -v     --      -ii   vvv    vi         -  
+  (AATGA)n#Simp          1 AATGAAAT-GAAATG--AAATGA-AATGAAATGAAATGAAATGAAATGAA 46
+
+  ChrC_C_glabra      43106 AAAAAATAATAATTCTAATGAAATGAA 43132
+                            vi    i -  - vv           
+  (AATGA)n#Simp         47 ATGAAATGA-AA-TGAAATGAAATGAA 71
+
+Matrix = Unknown
+Transitions / transversions = 0.62 (5/8)
+Gap_init rate = 0.09 (7 / 75), avg. gap size = 1.00 (7 / 7)
+
+31 2.70 2.63 0.00 ChrC_C_glabrata_CBS138 44555 44592 (549934) (TTCCACGAC)n#Simple_repeat 1 39 (0) c_b1s251i1
+
+  ChrC_C_glabra      44555 TTCCACG-CTTCCACGACTTCCACGGCTTCCACGACTTC 44592
+                                  -                 i             
+  (TTCCACGAC)n#          1 TTCCACGACTTCCACGACTTCCACGACTTCCACGACTTC 39
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/0)
+Gap_init rate = 0.03 (1 / 37), avg. gap size = 1.00 (1 / 1)
+
+12 19.41 0.00 5.41 ChrC_C_glabrata_CBS138 47750 47788 (546738) (ATCATTA)n#Simple_repeat 1 37 (0) m_b1s252i11
+
+  ChrC_C_glabra      47750 ATCATTATTCTATTCAATCATTGAAGAATAATCTTTAAT 47788
+                                  v  -   -       i vv v     v     
+  (ATCATTA)n#Si          1 ATCATTAATC-ATT-AATCATTAATCATTAATCATTAAT 37
+
+Matrix = Unknown
+Transitions / transversions = 0.20 (1/5)
+Gap_init rate = 0.05 (2 / 38), avg. gap size = 1.00 (2 / 2)
+
+39 2.55 0.00 0.00 ChrC_C_glabrata_CBS138 64308 64347 (530179) (AGAGAA)n#Simple_repeat 1 40 (0) c_b2s251i0
+
+  ChrC_C_glabra      64308 AGAGAAAGAGAAAGAGATAGAGAAAGAGAAAGAGAAAGAG 64347
+                                            v                      
+  (AGAGAA)n#Sim          1 AGAGAAAGAGAAAGAGAAAGAGAAAGAGAAAGAGAAAGAG 40
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/1)
+Gap_init rate = 0.00 (0 / 39), avg. gap size = 0.0 (0 / 0)
+
+15 5.56 0.00 0.00 ChrC_C_glabrata_CBS138 65024 65042 (529484) (TC)n#Simple_repeat 1 19 (0) m_b2s252i0
+
+  ChrC_C_glabra      65024 TCTCTCTCCCTCTCTCTCT 65042
+                                   i          
+  (TC)n#Simple_          1 TCTCTCTCTCTCTCTCTCT 19
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/0)
+Gap_init rate = 0.00 (0 / 18), avg. gap size = 0.0 (0 / 0)
+
+16 7.47 3.12 6.45 ChrC_C_glabrata_CBS138 67367 67398 (527128) (AT)n#Simple_repeat 1 31 (0) m_b2s252i1
+
+  ChrC_C_glabra      67367 ATATACATATTTATATATGAGTATATAT-TATA 67398
+                                i    v       - -       -    
+  (AT)n#Simple_          1 ATATATATATATATATAT-A-TATATATATATA 31
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/1)
+Gap_init rate = 0.10 (3 / 31), avg. gap size = 1.00 (3 / 3)
+
+13 4.15 3.70 3.70 ChrC_C_glabrata_CBS138 68526 68552 (525974) (TTGTT)n#Simple_repeat 1 27 (0) m_b2s252i2
+
+  ChrC_C_glabra      68526 TTGCTTTTGTTTTGTTTT-TTTCGTTTT 68552
+                              -              -   i     
+  (TTGTT)n#Simp          1 TTG-TTTTGTTTTGTTTTGTTTTGTTTT 27
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/0)
+Gap_init rate = 0.08 (2 / 26), avg. gap size = 1.00 (2 / 2)
+
+16 20.55 0.00 0.00 ChrC_C_glabrata_CBS138 72140 72178 (522348) (AGACGA)n#Simple_repeat 1 39 (0) m_b2s252i3
+
+  ChrC_C_glabra      72140 AGATGAAAACGAAGACGAGGACGACGAAGATGACGATGA 72178
+                              i   i          i     v  v  v     v  
+  (AGACGA)n#Sim          1 AGACGAAGACGAAGACGAAGACGAAGACGAAGACGAAGA 39
+
+Matrix = Unknown
+Transitions / transversions = 0.75 (3/4)
+Gap_init rate = 0.00 (0 / 38), avg. gap size = 0.0 (0 / 0)
+
+17 14.50 2.63 0.00 ChrC_C_glabrata_CBS138 77045 77082 (517444) (CATCTCA)n#Simple_repeat 1 39 (0) m_b2s252i4
+
+  ChrC_C_glabra      77045 CATCT-ACAACTGGCATCTCACAACTGACATCTCACATC 77082
+                                -   v  vi         v  v            
+  (CATCTCA)n#Si          1 CATCTCACATCTCACATCTCACATCTCACATCTCACATC 39
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.03 (1 / 37), avg. gap size = 1.00 (1 / 1)
+
+14 12.53 0.00 0.00 ChrC_C_glabrata_CBS138 77868 77893 (516633) (GAA)n#Simple_repeat 1 26 (0) m_b2s252i5
+
+  ChrC_C_glabra      77868 GAAGAAGAAACCGAAGAAGAAGAAGA 77893
+                                    ivv              
+  (GAA)n#Simple          1 GAAGAAGAAGAAGAAGAAGAAGAAGA 26
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (1/2)
+Gap_init rate = 0.00 (0 / 25), avg. gap size = 0.0 (0 / 0)
+
+13 18.86 2.63 2.63 ChrC_C_glabrata_CBS138 82323 82360 (512166) (TTC)n#Simple_repeat 1 38 (0) m_b2s252i6
+
+  ChrC_C_glabra      82323 TTCTTC-TCTTCTTTCTTCTTCTGTTTGTGCTTTTCCTT 82360
+                                 -     -          vi  v v   i i   
+  (TTC)n#Simple          1 TTCTTCTTCTTC-TTCTTCTTCTTCTTCTTCTTCTTCTT 38
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (3/3)
+Gap_init rate = 0.05 (2 / 37), avg. gap size = 1.00 (2 / 2)
+
+12 16.49 7.84 3.77 ChrC_C_glabrata_CBS138 82392 82442 (512084) (TATTG)n#Simple_repeat 1 53 (0) m_b2s252i7
+
+  ChrC_C_glabra      82392 TATTG-ATTATGATT-T-TTTTATTATATTATAGTTGTA-ACTAGTGTAT 82437
+                                -   i -   - -  v    i    i  -     -vv  v     
+  (TATTG)n#Simp          1 TATTGTATTGT-ATTGTATTGTATTGTATTGTA-TTGTATTGTATTGTAT 48
+
+  ChrC_C_glabra      82438 TGTAT 82442
+                                
+  (TATTG)n#Simp         49 TGTAT 53
+
+Matrix = Unknown
+Transitions / transversions = 0.75 (3/4)
+Gap_init rate = 0.12 (6 / 50), avg. gap size = 1.00 (6 / 6)
+
+18 10.36 0.00 0.00 ChrC_C_glabrata_CBS138 85334 85364 (509162) (ATCGC)n#Simple_repeat 1 31 (0) m_b2s252i8
+
+  ChrC_C_glabra      85334 ATCTCATCGCATCGCATCTCATCGCATCACA 85364
+                              v              v         i  
+  (ATCGC)n#Simp          1 ATCGCATCGCATCGCATCGCATCGCATCGCA 31
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (1/2)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+14 15.86 1.59 12.28 ChrC_C_glabrata_CBS138 85920 85982 (508544) (CTT)n#Simple_repeat 1 57 (0) m_b2s252i9
+
+  ChrC_C_glabra      85920 CTTCTTTTTCTTTCTTAGCCTCCTCTTTTTCTCCTGTCTT-TTCTTCTGC 85968
+                                 i   -     -- i  i    i    i  -    -       v 
+  (CTT)n#Simple          1 CTTCTTCTTC-TTCTT--CTTCTTCTTCTTCTTCT-TCTTCTTCTTCTTC 46
+
+  ChrC_C_glabra      85969 AATTCTTTCATCTT 85982
+                           --   -   v    
+  (CTT)n#Simple         47 --TTC-TTCTTCTT 57
+
+Matrix = Unknown
+Transitions / transversions = 2.50 (5/2)
+Gap_init rate = 0.13 (8 / 62), avg. gap size = 1.00 (8 / 8)
+
+12 13.87 0.00 0.00 ChrC_C_glabrata_CBS138 86740 86763 (507763) (TCA)n#Simple_repeat 1 24 (0) m_b2s252i10
+
+  ChrC_C_glabra      86740 TCATCATCATCCTCATCAAAATCA 86763
+                                      v      vv    
+  (TCA)n#Simple          1 TCATCATCATCATCATCATCATCA 24
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/3)
+Gap_init rate = 0.00 (0 / 23), avg. gap size = 0.0 (0 / 0)
+
+17 24.83 0.00 0.00 ChrC_C_glabrata_CBS138 87274 87321 (507205) (TTTTCA)n#Simple_repeat 1 48 (0) m_b2s252i11
+
+  ChrC_C_glabra      87274 TTTTTACTATCATTTTCATCTTCATTTTCTTCTTCATCATCGTTATCA 87321
+                               i i v          i         v i     iv  i  v   
+  (TTTTCA)n#Sim          1 TTTTCATTTTCATTTTCATTTTCATTTTCATTTTCATTTTCATTTTCA 48
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (6/4)
+Gap_init rate = 0.00 (0 / 47), avg. gap size = 0.0 (0 / 0)
+
+13 26.84 0.00 0.00 ChrC_C_glabrata_CBS138 87282 87321 (507205) (ATC)n#Simple_repeat 1 40 (0) m_b2s252i12
+
+  ChrC_C_glabra      87282 ATCATTTTCATCTTCATTTTCTTCTTCATCATCGTTATCA 87321
+                                iv     v    iv  v  v        i i    
+  (ATC)n#Simple          1 ATCATCATCATCATCATCATCATCATCATCATCATCATCA 40
+
+Matrix = Unknown
+Transitions / transversions = 0.80 (4/5)
+Gap_init rate = 0.00 (0 / 39), avg. gap size = 0.0 (0 / 0)
+
+14 21.18 2.63 0.00 ChrC_C_glabrata_CBS138 87752 87789 (506737) (TCT)n#Simple_repeat 1 39 (0) m_b2s252i13
+
+  ChrC_C_glabra      87752 TCTTC-TCATCCACTTCTTCTCCTATATCTTCTTCTTCT 87789
+                                -  v  iv        i  viv            
+  (TCT)n#Simple          1 TCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCT 39
+
+Matrix = Unknown
+Transitions / transversions = 0.75 (3/4)
+Gap_init rate = 0.03 (1 / 37), avg. gap size = 1.00 (1 / 1)
+
+19 29.31 1.39 1.39 ChrC_C_glabrata_CBS138 87895 87966 (506560) (TCA)n#Simple_repeat 1 72 (0) m_b2s252i14
+
+  ChrC_C_glabra      87895 TCGTCATCATCATCA-GAGCTACTGCTAGTATCGTCGTCGTCATCATCAT 87943
+                             i            -v v vv vv - vi   i  i  i          
+  (TCA)n#Simple          1 TCATCATCATCATCATCATCATCATC-ATCATCATCATCATCATCATCAT 49
+
+  ChrC_C_glabra      87944 CATCATCGTCTTCACCTTCTTCA 87966
+                                  i  v   i v  v   
+  (TCA)n#Simple         50 CATCATCATCATCATCATCATCA 72
+
+Matrix = Unknown
+Transitions / transversions = 0.70 (7/10)
+Gap_init rate = 0.03 (2 / 71), avg. gap size = 1.00 (2 / 2)
+
+26 0.00 0.00 0.00 ChrC_C_glabrata_CBS138 88591 88618 (505908) (A)n#Simple_repeat 1 28 (0) m_b2s252i15
+
+  ChrC_C_glabra      88591 AAAAAAAAAAAAAAAAAAAAAAAAAAAA 88618
+                                                       
+  (A)n#Simple_r          1 AAAAAAAAAAAAAAAAAAAAAAAAAAAA 28
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.00 (0 / 27), avg. gap size = 0.0 (0 / 0)
+
+17 11.45 8.16 1.92 ChrC_C_glabrata_CBS138 89231 89279 (505247) (GAGAAG)n#Simple_repeat 1 52 (0) m_b2s252i16
+
+  ChrC_C_glabra      89231 GAGGAGGCTGACGGAGAAGGA-TA-GAGAAGGAG-A-GAGAAGGAGAACG 89276
+                              i   -v  v         -v -         - -           v 
+  (GAGAAG)n#Sim          1 GAGAAGG-AGAAGGAGAAGGAGAAGGAGAAGGAGAAGGAGAAGGAGAAGG 49
+
+  ChrC_C_glabra      89277 AGA 89279
+                              
+  (GAGAAG)n#Sim         50 AGA 52
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.10 (5 / 48), avg. gap size = 1.00 (5 / 5)
+
+35 2.70 0.00 0.00 ChrC_C_glabrata_CBS138 89417 89454 (505072) (AGCCCACGC)n#Simple_repeat 1 38 (0) c_b2s251i1
+
+  ChrC_C_glabra      89417 AGCCCACGCAGCCCACGCAGCCCACGCAGCCCGCGCAG 89454
+                                                           i     
+  (AGCCCACGC)n#          1 AGCCCACGCAGCCCACGCAGCCCACGCAGCCCACGCAG 38
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/0)
+Gap_init rate = 0.00 (0 / 37), avg. gap size = 0.0 (0 / 0)
+
+27 3.42 0.00 0.00 ChrC_C_glabrata_CBS138 94150 94179 (500347) (TGTCTG)n#Simple_repeat 1 30 (0) c_b2s251i2
+
+  ChrC_C_glabra      94150 TGTCTGTGTCTGTGTCTGTGTCTGTCTCTG 94179
+                                                    v    
+  (TGTCTG)n#Sim          1 TGTCTGTGTCTGTGTCTGTGTCTGTGTCTG 30
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/1)
+Gap_init rate = 0.00 (0 / 29), avg. gap size = 0.0 (0 / 0)
+
+13 18.38 0.00 0.00 ChrC_C_glabrata_CBS138 96922 96952 (497574) (GATGAC)n#Simple_repeat 1 31 (0) m_b2s252i17
+
+  ChrC_C_glabra      96922 GAAGACGGTGACGATCACGACGACGATGGCG 96952
+                             v    i       v    i       i  
+  (GATGAC)n#Sim          1 GATGACGATGACGATGACGATGACGATGACG 31
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+13 18.38 0.00 0.00 ChrC_C_glabrata_CBS138 97228 97258 (497268) (GATGAC)n#Simple_repeat 1 31 (0) m_b2s252i18
+
+  ChrC_C_glabra      97228 GAAGACGGTGACGATCACGACGACGATGGCG 97258
+                             v    i       v    i       i  
+  (GATGAC)n#Sim          1 GATGACGATGACGATGACGATGACGATGACG 31
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+13 18.38 0.00 0.00 ChrC_C_glabrata_CBS138 97534 97564 (496962) (GATGAC)n#Simple_repeat 1 31 (0) m_b2s252i19
+
+  ChrC_C_glabra      97534 GAAGACGGTGACGATCACGACGACGATGGCG 97564
+                             v    i       v    i       i  
+  (GATGAC)n#Sim          1 GATGACGATGACGATGACGATGACGATGACG 31
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+13 19.88 4.88 0.00 ChrC_C_glabrata_CBS138 100086 100126 (494400) (GAGAGA)n#Simple_repeat 1 43 (0) m_b2s252i20
+
+  ChrC_C_glabra     100086 GAGA-AGA-AGAGAGAAGGAGAGAGAAGGAGAACGAGAGCGAG 100126
+                               -   -       ii        ii    iv     v   
+  (GAGAGA)n#Sim          1 GAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAGAG 43
+
+Matrix = Unknown
+Transitions / transversions = 2.50 (5/2)
+Gap_init rate = 0.05 (2 / 40), avg. gap size = 1.00 (2 / 2)
+
+15 20.77 2.17 2.17 ChrC_C_glabrata_CBS138 103547 103592 (490934) (AAATAC)n#Simple_repeat 1 46 (0) m_b2s252i21
+
+  ChrC_C_glabra     103547 AATTACAAAT-GAAATCACAAATGGAATTACAAATGGAATTACAAAT 103592
+                             v       -v    -      iv  v       iv  v       
+  (AAATAC)n#Sim          1 AAATACAAATACAAAT-ACAAATACAAATACAAATACAAATACAAAT 46
+
+Matrix = Unknown
+Transitions / transversions = 0.33 (2/6)
+Gap_init rate = 0.04 (2 / 45), avg. gap size = 1.00 (2 / 2)
+
+17 11.45 8.16 1.92 ChrC_C_glabrata_CBS138 109507 109555 (484971) (GAGAAG)n#Simple_repeat 1 52 (0) m_b3s252i0
+
+  ChrC_C_glabra     109507 GAGGAGGCTGACGGAGAAGGA-TA-GAGAAGGAG-A-GAGAAGGAGAACG 109552
+                              i   -v  v         -v -         - -           v 
+  (GAGAAG)n#Sim          1 GAGAAGG-AGAAGGAGAAGGAGAAGGAGAAGGAGAAGGAGAAGGAGAAGG 49
+
+  ChrC_C_glabra     109553 AGA 109555
+                              
+  (GAGAAG)n#Sim         50 AGA 52
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.10 (5 / 48), avg. gap size = 1.00 (5 / 5)
+
+35 2.70 0.00 0.00 ChrC_C_glabrata_CBS138 109693 109730 (484796) (AGCCCACGC)n#Simple_repeat 1 38 (0) c_b3s251i0
+
+  ChrC_C_glabra     109693 AGCCCACGCAGCCCACGCAGCCCACGCAGCCCGCGCAG 109730
+                                                           i     
+  (AGCCCACGC)n#          1 AGCCCACGCAGCCCACGCAGCCCACGCAGCCCACGCAG 38
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/0)
+Gap_init rate = 0.00 (0 / 37), avg. gap size = 0.0 (0 / 0)
+
+233 24.35 0.00 0.37 ChrC_C_glabrata_CBS138 115108 115592 (478934) (CATCTC)n#Simple_repeat 1 484 (63) m_b3s252i1
+
+  ChrC_C_glabra     115108 CATCTCCTTCACCATCACCAAGTCCAAAGCCATCTCCGTCCCCATCTCCA 115157
+                                  v  v     v   vv    vvv        i  i         
+  (CATCTC)n#Sim          1 CATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCA 50
+
+  ChrC_C_glabra     115158 TCTCCATCTCCATCCCCATCCCCATCTCCATCTCCATCCCCATCTCCAAG 115207
+                                         i     i                 i         vv
+  (CATCTC)n#Sim         51 TCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATC 100
+
+  ChrC_C_glabra     115208 TCCATCTCCATCCCCATCTCCATCTCCATCCCCATCCCCATCACCAAGTC 115257
+                                       i                 i     i     v   vv  
+  (CATCTC)n#Sim        101 TCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTC 150
+
+  ChrC_C_glabra     115258 CATCGCCAAGTCCAAAGCCATCTCCTTCACCATCTCCATCCCCAAGCCCA 115307
+                               v   vv    vvv        v  v           i   vvi   
+  (CATCTC)n#Sim        151 CATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCA 200
+
+  ChrC_C_glabra     115308 TCTCCATCACCAAGTCCATCGCCAAGCCCATCTCCTTCACCATCTTTTTC 115357
+                                   v   vv      v   vvi        v  v      iiv  
+  (CATCTC)n#Sim        201 TCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATC 250
+
+  ChrC_C_glabra     115358 ACCAGGTCCAAAGCCATCACCAAGTCCAAAGCCATCCCCATCTCCATCCC 115407
+                           v   vv    vvv     v   vv    vvv     i           i 
+  (CATCTC)n#Sim        251 TCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTC 300
+
+  ChrC_C_glabra     115408 CATCCCCATCTCCATCCCCATCCCCATCTCCATCCCCATCCCCATCTCCA 115457
+                               i           i     i           i     i         
+  (CATCTC)n#Sim        301 CATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCA 350
+
+  ChrC_C_glabra     115458 TCCCCATCCCCATCGCCTAGTCCATCTCCTTCACCATCTCCATCCCCAAG 115507
+                             i     i     v  vvv         v  v           i   vv
+  (CATCTC)n#Sim        351 TCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATC 400
+
+  ChrC_C_glabra     115508 CCCATCTCCATCACCAAGTCCATCGCCAAGCCCATCTCCTTCACCATCTT 115557
+                           i           v   vv      v   vvi        v  v      i
+  (CATCTC)n#Sim        401 TCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTC 450
+
+  ChrC_C_glabra     115558 TTTCACCAGGTCCAAAGCCATCACCAAGTCCAAAG 115592
+                           iv  v   vv    vvv     v   vv   -- v
+  (CATCTC)n#Sim        451 CATCTCCATCTCCATCTCCATCTCCATCTCC--AT 483
+
+Matrix = Unknown
+Transitions / transversions = 0.38 (27/71)
+Gap_init rate = 0.00 (2 / 484), avg. gap size = 1.00 (2 / 2)
+
+35 5.13 0.00 0.00 ChrC_C_glabrata_CBS138 115593 115633 (478893) (CCATCC)n#Simple_repeat 1 41 (0) c_b3s251i1
+
+  ChrC_C_glabra     115593 CCATCCCCATCTCCATCCCCATCCCCATCTCCATCCCCATC 115633
+                                      i                 i           
+  (CCATCC)n#Sim          1 CCATCCCCATCCCCATCCCCATCCCCATCCCCATCCCCATC 41
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/0)
+Gap_init rate = 0.00 (0 / 40), avg. gap size = 0.0 (0 / 0)
+
+233 24.35 0.00 0.37 ChrC_C_glabrata_CBS138 115634 115696 (478830) (CATCTC)n#Simple_repeat 485 548 (-1) m_b3s252i1
+
+  ChrC_C_glabra     115634 GCCTAGTCCATCTCCATCACCAAGTCCATCTCCATCACCATATCCTTCAC 115683
+                           v  vvv            v   vv            v    v   v  v 
+  (CATCTC)n#Sim        485 TCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTCCATCTC 534
+
+  ChrC_C_glabra     115684 CAAATCCCTTTCC 115696
+                             vv   v i   
+  (CATCTC)n#Sim        535 CATCTCCATCTCC 547
+
+Matrix = Unknown
+Transitions / transversions = 0.07 (1/14)
+Gap_init rate = 0.00 (0 / 62), avg. gap size = 0.0 (0 / 0)
+
+15 13.32 0.00 5.71 ChrC_C_glabrata_CBS138 116692 116728 (477798) (AATAAA)n#Simple_repeat 1 35 (0) m_b3s252i2
+
+  ChrC_C_glabra     116692 AATGAAAAATAATAATAAAACTAAAACATATAATTAA 116728
+                              -        v       v     -   v  v   
+  (AATAAA)n#Sim          1 AAT-AAAAATAAAAATAAAAATAAAA-ATAAAAATAA 35
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/4)
+Gap_init rate = 0.06 (2 / 36), avg. gap size = 1.00 (2 / 2)
+
+23 15.27 0.00 0.00 ChrC_C_glabrata_CBS138 118872 118915 (475611) (AAGAACA)n#Simple_repeat 1 44 (0) m_b3s252i3
+
+  ChrC_C_glabra     118872 AAGAACGAAGAACAAAGAATGAAGAACAATCAACAAAGAATAAA 118915
+                                 i            ii        vv         i   
+  (AAGAACA)n#Si          1 AAGAACAAAGAACAAAGAACAAAGAACAAAGAACAAAGAACAAA 44
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (4/2)
+Gap_init rate = 0.00 (0 / 43), avg. gap size = 0.0 (0 / 0)
+
+15 20.77 2.17 2.17 ChrC_C_glabrata_CBS138 122077 122122 (472404) (AAATAC)n#Simple_repeat 1 46 (0) m_b3s252i4
+
+  ChrC_C_glabra     122077 AATTACAAAT-GAAATCACAAATGGAATTACAAATGGAATTACAAAT 122122
+                             v       -v    -      iv  v       iv  v       
+  (AAATAC)n#Sim          1 AAATACAAATACAAAT-ACAAATACAAATACAAATACAAATACAAAT 46
+
+Matrix = Unknown
+Transitions / transversions = 0.33 (2/6)
+Gap_init rate = 0.04 (2 / 45), avg. gap size = 1.00 (2 / 2)
+
+13 26.35 0.00 0.00 ChrC_C_glabrata_CBS138 123046 123086 (471440) (AAAGGA)n#Simple_repeat 1 41 (0) m_b3s252i5
+
+  ChrC_C_glabra     123046 AAATGTAAACCAAATGGGAAAGGAATTGGAAAAGGAAATGG 123086
+                              v v   vv   v  i       vv           v  
+  (AAAGGA)n#Sim          1 AAAGGAAAAGGAAAAGGAAAAGGAAAAGGAAAAGGAAAAGG 41
+
+Matrix = Unknown
+Transitions / transversions = 0.12 (1/8)
+Gap_init rate = 0.00 (0 / 40), avg. gap size = 0.0 (0 / 0)
+
+13 18.38 0.00 0.00 ChrC_C_glabrata_CBS138 125003 125033 (469493) (GATGAC)n#Simple_repeat 1 31 (0) m_b3s252i6
+
+  ChrC_C_glabra     125003 GAAGACGGTGACGATCACGACGACGATGGCG 125033
+                             v    i       v    i       i  
+  (GATGAC)n#Sim          1 GATGACGATGACGATGACGATGACGATGACG 31
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+13 18.38 0.00 0.00 ChrC_C_glabrata_CBS138 125309 125339 (469187) (GATGAC)n#Simple_repeat 1 31 (0) m_b3s252i7
+
+  ChrC_C_glabra     125309 GAAGACGGTGACGATCACGACGACGATGGCG 125339
+                             v    i       v    i       i  
+  (GATGAC)n#Sim          1 GATGACGATGACGATGACGATGACGATGACG 31
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+15 30.73 2.35 3.57 ChrC_C_glabrata_CBS138 125498 125582 (468944) (GAC)n#Simple_repeat 1 84 (0) m_b3s252i8
+
+  ChrC_C_glabra     125498 GACGACGACGGTGTCGACGATCACGCCAGCGGAGGTTGACTAC-ACGACG 125546
+                                     ii v      iv   v - vv  v vi   v  -      
+  (GAC)n#Simple          1 GACGACGACGACGACGACGACGACGAC-GACGACGACGACGACGACGACG 49
+
+  ChrC_C_glabra     125547 ACGATCGACAAGGGCAACGGTGACTTCGA-GACAGAC 125582
+                               -    i v i i   ii   vv   -   -   
+  (GAC)n#Simple         50 ACGA-CGACGACGACGACGACGACGACGACGAC-GAC 84
+
+Matrix = Unknown
+Transitions / transversions = 0.82 (9/11)
+Gap_init rate = 0.06 (5 / 84), avg. gap size = 1.00 (5 / 5)
+
+17 11.45 8.16 1.92 ChrC_C_glabrata_CBS138 127570 127618 (466908) (GAGAAG)n#Simple_repeat 1 52 (0) m_b3s252i9
+
+  ChrC_C_glabra     127570 GAGGAGGCTGACGGAGAAGGA-TA-GAGAAGGAG-A-GAGAAGGAGAACG 127615
+                              i   -v  v         -v -         - -           v 
+  (GAGAAG)n#Sim          1 GAGAAGG-AGAAGGAGAAGGAGAAGGAGAAGGAGAAGGAGAAGGAGAAGG 49
+
+  ChrC_C_glabra     127616 AGA 127618
+                              
+  (GAGAAG)n#Sim         50 AGA 52
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.10 (5 / 48), avg. gap size = 1.00 (5 / 5)
+
+35 2.70 0.00 0.00 ChrC_C_glabrata_CBS138 127756 127793 (466733) (AGCCCACGC)n#Simple_repeat 1 38 (0) c_b3s251i2
+
+  ChrC_C_glabra     127756 AGCCCACGCAGCCCACGCAGCCCACGCAGCCCGCGCAG 127793
+                                                           i     
+  (AGCCCACGC)n#          1 AGCCCACGCAGCCCACGCAGCCCACGCAGCCCACGCAG 38
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/0)
+Gap_init rate = 0.00 (0 / 37), avg. gap size = 0.0 (0 / 0)
+
+12 7.19 2.86 9.09 ChrC_C_glabrata_CBS138 131630 131664 (462862) (ATAGTG)n#Simple_repeat 1 33 (0) m_b3s252i10
+
+  ChrC_C_glabra     131630 ATGGTGCAGAGTGTATAGTG-TATGTGATAGTGATA 131664
+                             i   - v    -      -  -            
+  (ATAGTG)n#Sim          1 ATAGTG-ATAGTG-ATAGTGATA-GTGATAGTGATA 33
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/1)
+Gap_init rate = 0.12 (4 / 34), avg. gap size = 1.00 (4 / 4)
+
+27 3.42 0.00 0.00 ChrC_C_glabrata_CBS138 132480 132509 (462017) (TGTCTG)n#Simple_repeat 1 30 (0) c_b3s251i3
+
+  ChrC_C_glabra     132480 TGTCTGTGTCTGTGTCTGTGTCTGTCTCTG 132509
+                                                    v    
+  (TGTCTG)n#Sim          1 TGTCTGTGTCTGTGTCTGTGTCTGTGTCTG 30
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/1)
+Gap_init rate = 0.00 (0 / 29), avg. gap size = 0.0 (0 / 0)
+
+49 0.00 0.00 0.00 ChrC_C_glabrata_CBS138 133910 133954 (460572) (GTTTGAAAA)n#Simple_repeat 1 45 (0) c_b3s251i4
+
+  ChrC_C_glabra     133910 GTTTGAAAAGTTTGAAAAGTTTGAAAAGTTTGAAAAGTTTGAAAA 133954
+                                                                        
+  (GTTTGAAAA)n#          1 GTTTGAAAAGTTTGAAAAGTTTGAAAAGTTTGAAAAGTTTGAAAA 45
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.00 (0 / 44), avg. gap size = 0.0 (0 / 0)
+
+13 18.38 0.00 0.00 ChrC_C_glabrata_CBS138 135284 135314 (459212) (GATGAC)n#Simple_repeat 1 31 (0) m_b3s252i11
+
+  ChrC_C_glabra     135284 GAAGACGGTGACGATCACGACGACGATGGCG 135314
+                             v    i       v    i       i  
+  (GATGAC)n#Sim          1 GATGACGATGACGATGACGATGACGATGACG 31
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+13 18.38 0.00 0.00 ChrC_C_glabrata_CBS138 135590 135620 (458906) (GATGAC)n#Simple_repeat 1 31 (0) m_b3s252i12
+
+  ChrC_C_glabra     135590 GAAGACGGTGACGATCACGACGACGATGGCG 135620
+                             v    i       v    i       i  
+  (GATGAC)n#Sim          1 GATGACGATGACGATGACGATGACGATGACG 31
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+13 18.38 0.00 0.00 ChrC_C_glabrata_CBS138 135896 135926 (458600) (GATGAC)n#Simple_repeat 1 31 (0) m_b3s252i13
+
+  ChrC_C_glabra     135896 GAAGACGGTGACGATCACGACGACGATGGCG 135926
+                             v    i       v    i       i  
+  (GATGAC)n#Sim          1 GATGACGATGACGATGACGATGACGATGACG 31
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+17 11.45 8.16 1.92 ChrC_C_glabrata_CBS138 138440 138488 (456038) (GAGAAG)n#Simple_repeat 1 52 (0) m_b3s252i14
+
+  ChrC_C_glabra     138440 GAGGAGGCTGACGGAGAAGGA-TA-GAGAAGGAG-A-GAGAAGGAGAACG 138485
+                              i   -v  v         -v -         - -           v 
+  (GAGAAG)n#Sim          1 GAGAAGG-AGAAGGAGAAGGAGAAGGAGAAGGAGAAGGAGAAGGAGAAGG 49
+
+  ChrC_C_glabra     138486 AGA 138488
+                              
+  (GAGAAG)n#Sim         50 AGA 52
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.10 (5 / 48), avg. gap size = 1.00 (5 / 5)
+
+39 2.22 0.00 4.17 ChrC_C_glabrata_CBS138 138630 138679 (455847) (CCACGCAG)n#Simple_repeat 1 48 (0) c_b3s251i5
+
+  ChrC_C_glabra     138630 CCACGCAGCCCACGCAGCCCGCGCAGCCACGCAGCCACGCAGCCACGCAG 138679
+                                   -        -  i                             
+  (CCACGCAG)n#S          1 CCACGCAG-CCACGCAG-CCACGCAGCCACGCAGCCACGCAGCCACGCAG 48
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/0)
+Gap_init rate = 0.04 (2 / 49), avg. gap size = 1.00 (2 / 2)
+
+23 15.27 0.00 0.00 ChrC_C_glabrata_CBS138 139838 139881 (454645) (AAGAACA)n#Simple_repeat 1 44 (0) m_b3s252i15
+
+  ChrC_C_glabra     139838 AAGAACGAAGAACAAAGAATGAAGAACAATCAACAAAGAATAAA 139881
+                                 i            ii        vv         i   
+  (AAGAACA)n#Si          1 AAGAACAAAGAACAAAGAACAAAGAACAAAGAACAAAGAACAAA 44
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (4/2)
+Gap_init rate = 0.00 (0 / 43), avg. gap size = 0.0 (0 / 0)
+
+15 20.77 2.17 2.17 ChrC_C_glabrata_CBS138 143048 143093 (451433) (AAATAC)n#Simple_repeat 1 46 (0) m_b3s252i16
+
+  ChrC_C_glabra     143048 AATTACAAAT-GAAATCACAAATGGAATTACAAATGGAATTACAAAT 143093
+                             v       -v    -      iv  v       iv  v       
+  (AAATAC)n#Sim          1 AAATACAAATACAAAT-ACAAATACAAATACAAATACAAATACAAAT 46
+
+Matrix = Unknown
+Transitions / transversions = 0.33 (2/6)
+Gap_init rate = 0.04 (2 / 45), avg. gap size = 1.00 (2 / 2)
+
+17 22.23 3.28 3.28 ChrC_C_glabrata_CBS138 146219 146279 (448247) (CAC)n#Simple_repeat 1 61 (0) m_b3s252i17
+
+  ChrC_C_glabra     146219 CACCACCACCATCTCCACCATCA-CACCTGCTGAGCAAGACTA-CACCAC 146266
+                                      i v      i  -    -i -v v  vv  i -      
+  (CAC)n#Simple          1 CACCACCACCACCACCACCACCACCACC-AC-CACCACCACCACCACCAC 48
+
+  ChrC_C_glabra     146267 CACCATCACCTCC 146279
+                                i    v  
+  (CAC)n#Simple         49 CACCACCACCACC 61
+
+Matrix = Unknown
+Transitions / transversions = 0.83 (5/6)
+Gap_init rate = 0.07 (4 / 60), avg. gap size = 1.00 (4 / 4)
+
+13 18.38 0.00 0.00 ChrC_C_glabrata_CBS138 146336 146366 (448160) (GATGAC)n#Simple_repeat 1 31 (0) m_b3s252i18
+
+  ChrC_C_glabra     146336 GAAGACGGTGACGATCACGACGACGATGGCG 146366
+                             v    i       v    i       i  
+  (GATGAC)n#Sim          1 GATGACGATGACGATGACGATGACGATGACG 31
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+12 15.04 8.11 0.00 ChrC_C_glabrata_CBS138 157041 157077 (437449) (TTTCTTG)n#Simple_repeat 1 40 (0) m_b3s252i19
+
+  ChrC_C_glabra     157041 TTTCTAGTTTCTTG-TTC-CGCTGCTTGTTT-TTGCTTCT 157077
+                                v        -   -i i v       -   i    
+  (TTTCTTG)n#Si          1 TTTCTTGTTTCTTGTTTCTTGTTTCTTGTTTCTTGTTTCT 40
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.08 (3 / 36), avg. gap size = 1.00 (3 / 3)
+
+18 0.00 0.00 0.00 ChrC_C_glabrata_CBS138 157603 157624 (436902) (GCT)n#Simple_repeat 1 22 (0) m_b3s252i20
+
+  ChrC_C_glabra     157603 GCTGCTGCTGCTGCTGCTGCTG 157624
+                                                 
+  (GCT)n#Simple          1 GCTGCTGCTGCTGCTGCTGCTG 22
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.00 (0 / 21), avg. gap size = 0.0 (0 / 0)
+
+15 16.94 0.00 0.00 ChrC_C_glabrata_CBS138 160228 160260 (434266) (TCATCA)n#Simple_repeat 1 33 (0) m_b3s252i21
+
+  ChrC_C_glabra     160228 TCCTCATCGTCATCTTCATCATCATAACCATCA 160260
+                             v     i     v          v i     
+  (TCATCA)n#Sim          1 TCATCATCATCATCATCATCATCATCATCATCA 33
+
+Matrix = Unknown
+Transitions / transversions = 0.67 (2/3)
+Gap_init rate = 0.00 (0 / 32), avg. gap size = 0.0 (0 / 0)
+
+37 0.00 0.00 0.00 ChrC_C_glabrata_CBS138 164999 165032 (429494) (TTA)n#Simple_repeat 1 34 (0) c_b4s251i0
+
+  ChrC_C_glabra     164999 TTATTATTATTATTATTATTATTATTATTATTAT 165032
+                                                             
+  (TTA)n#Simple          1 TTATTATTATTATTATTATTATTATTATTATTAT 34
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.00 (0 / 33), avg. gap size = 0.0 (0 / 0)
+
+20 28.39 1.83 5.71 ChrC_C_glabrata_CBS138 172513 172621 (421905) (AGAAGA)n#Simple_repeat 1 105 (0) m_b4s252i0
+
+  ChrC_C_glabra     172513 AGAAGAAGAAGAAGGAGATGGAGTTGCTACATAAGATGGAGATAGTACAG 172562
+                                         i   v i  vv vviv v    v i   -  - -  
+  (AGAAGA)n#Sim          1 AGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGA-AG-A-AG 47
+
+  ChrC_C_glabra     172563 CAGAA-ACGTGAGAAGGAGAAAGAGAAGCAAAGGATAGAGGAAG-AGAAG 172610
+                           v    - v -i     i    ii     v i i  -   i    -     
+  (AGAAGA)n#Sim         48 AAGAAGAAG-AAGAAGAAGAAGAAGAAGAAGAAGA-AGAAGAAGAAGAAG 95
+
+  ChrC_C_glabra     172611 AGGCAAGAAGA 172621
+                            i -       
+  (AGAAGA)n#Sim         96 AAG-AAGAAGA 105
+
+Matrix = Unknown
+Transitions / transversions = 1.09 (12/11)
+Gap_init rate = 0.07 (8 / 108), avg. gap size = 1.00 (8 / 8)
+
+39 4.03 1.89 1.89 ChrC_C_glabrata_CBS138 173190 173242 (421284) (CAGCCT)n#Simple_repeat 1 53 (0) c_b4s251i1
+
+  ChrC_C_glabra     173190 CAGCCTCAGCCTCAGCCTCAGCCACAGCCTCAGCCTCAGTCC-CAGTCTC 173238
+                                                  v               -  -   i   
+  (CAGCCT)n#Sim          1 CAGCCTCAGCCTCAGCCTCAGCCTCAGCCTCAGCCTCAG-CCTCAGCCTC 49
+
+  ChrC_C_glabra     173239 AGCC 173242
+                               
+  (CAGCCT)n#Sim         50 AGCC 53
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/1)
+Gap_init rate = 0.04 (2 / 52), avg. gap size = 1.00 (2 / 2)
+
+19 9.47 2.94 0.00 ChrC_C_glabrata_CBS138 176254 176287 (418239) (CTTA)n#Simple_repeat 1 35 (0) m_b4s252i1
+
+  ChrC_C_glabra     176254 CTTACTTCCTTCCTTACTTACTTACTT-CTTTCTT 176287
+                                  v   v               -   v   
+  (CTTA)n#Simpl          1 CTTACTTACTTACTTACTTACTTACTTACTTACTT 35
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/3)
+Gap_init rate = 0.03 (1 / 33), avg. gap size = 1.00 (1 / 1)
+
+27 15.05 0.00 0.00 ChrC_C_glabrata_CBS138 182445 182488 (412038) (A)n#Simple_repeat 1 44 (0) m_b4s252i2
+
+  ChrC_C_glabra     182445 AAAAGAAAAAAAAAAAAACAAAACAAAAAAATAAATGAAAAAAA 182488
+                               i             v    v       v   vi       
+  (A)n#Simple_r          1 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 44
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (2/4)
+Gap_init rate = 0.00 (0 / 43), avg. gap size = 0.0 (0 / 0)
+
+18 7.16 3.33 0.00 ChrC_C_glabrata_CBS138 186386 186415 (408111) (TAA)n#Simple_repeat 1 31 (0) m_b4s252i3
+
+  ChrC_C_glabra     186386 TAATAGTAATAATAATAGTAATAA-AATAAT 186415
+                                i           i      -      
+  (TAA)n#Simple          1 TAATAATAATAATAATAATAATAATAATAAT 31
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/0)
+Gap_init rate = 0.03 (1 / 29), avg. gap size = 1.00 (1 / 1)
+
+31 23.91 3.54 2.63 ChrC_C_glabrata_CBS138 188890 189002 (405524) (TGAAA)n#Simple_repeat 1 114 (0) m_b4s252i4
+
+  ChrC_C_glabra     188890 TGGAAGGGAATCAAAGTCAAATG-AATGAAATGAAATGAATAAAAATGAA 188938
+                             i  v i   v   - v     -                vvi       
+  (TGAAA)n#Simp          1 TGAAATGAAATGAAA-TGAAATGAAATGAAATGAAATGAAATGAAATGAA 49
+
+  ChrC_C_glabra     188939 ATTATTAACAAATGGAAAAGAAGTGAATTAAAAT-AAAACACAAAAAATG 188987
+                             v -v vv    -    v   i    v i    -   vv v vi     
+  (TGAAA)n#Simp         50 ATGA-AATGAAAT-GAAATGAAATGAAATGAAATGAAATGAAATGAAATG 97
+
+  ChrC_C_glabra     188988 AAAT-AAA-GAATTGAA 189002
+                               -   -   v    
+  (TGAAA)n#Simp         98 AAATGAAATGAAATGAA 114
+
+Matrix = Unknown
+Transitions / transversions = 0.38 (6/16)
+Gap_init rate = 0.06 (7 / 112), avg. gap size = 1.00 (7 / 7)
+
+17 16.38 0.00 0.00 ChrC_C_glabrata_CBS138 198425 198458 (396068) (GAAA)n#Simple_repeat 1 34 (0) m_b4s252i5
+
+  ChrC_C_glabra     198425 GAAAGACAGAAAGACAGAAAGTAAGAGAGAGAGA 198458
+                                 v       v      v    i   i   
+  (GAAA)n#Simpl          1 GAAAGAAAGAAAGAAAGAAAGAAAGAAAGAAAGA 34
+
+Matrix = Unknown
+Transitions / transversions = 0.67 (2/3)
+Gap_init rate = 0.00 (0 / 33), avg. gap size = 0.0 (0 / 0)
+
+13 23.86 0.00 7.55 ChrC_C_glabrata_CBS138 198856 198912 (395614) (CACACT)n#Simple_repeat 1 53 (0) m_b4s252i6
+
+  ChrC_C_glabra     198856 CATACTCCAAACTTCAAACTTCACACTTCATATACACGCTCACGCTCATA 198905
+                             i   -  v  -   v  -      -   i iv   i     i    i 
+  (CACACT)n#Sim          1 CACACT-CACAC-TCACAC-TCACAC-TCACACTCACACTCACACTCACA 46
+
+  ChrC_C_glabra     198906 CTCTCAC 198912
+                              v   
+  (CACACT)n#Sim         47 CTCACAC 53
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (6/4)
+Gap_init rate = 0.07 (4 / 56), avg. gap size = 1.00 (4 / 4)
+
+30 9.04 0.00 0.00 ChrC_C_glabrata_CBS138 199116 199162 (395364) (ACTAGAACC)n#Simple_repeat 1 47 (0) c_b4s251i2
+
+  ChrC_C_glabra     199116 ACTAGTACCACTAGTACCACTAGAACCACCAGAACAACTAGAACCAC 199162
+                                v        v              i     v           
+  (ACTAGAACC)n#          1 ACTAGAACCACTAGAACCACTAGAACCACTAGAACCACTAGAACCAC 47
+
+Matrix = Unknown
+Transitions / transversions = 0.33 (1/3)
+Gap_init rate = 0.00 (0 / 46), avg. gap size = 0.0 (0 / 0)
+
+25 23.69 0.00 0.00 ChrC_C_glabrata_CBS138 199289 199352 (395174) (CTCGTC)n#Simple_repeat 1 64 (0) m_b4s252i7
+
+  ChrC_C_glabra     199289 CTCTTTCTCCTCGTCCTCCTCGTCCTCGTCCTCGTCCACGCCGTCTTTCT 199338
+                              v i   v  v  v                     v  i v  v i  
+  (CTCGTC)n#Sim          1 CTCGTCCTCGTCCTCGTCCTCGTCCTCGTCCTCGTCCTCGTCCTCGTCCT 50
+
+  ChrC_C_glabra     199339 CTTCGTCGTCCCCG 199352
+                            v  v      i  
+  (CTCGTC)n#Sim         51 CGTCCTCGTCCTCG 64
+
+Matrix = Unknown
+Transitions / transversions = 0.44 (4/9)
+Gap_init rate = 0.00 (0 / 63), avg. gap size = 0.0 (0 / 0)
+
+15 17.68 4.08 4.08 ChrC_C_glabrata_CBS138 202894 202942 (391584) (GTT)n#Simple_repeat 1 49 (0) m_b4s252i8
+
+  ChrC_C_glabra     202894 GTTATTGTTGTTGTT-CTGTTATATG-CGCGGTCAGTTGTTGTTGTTGTT 202941
+                              i           -i    i -  -i iv  -v               
+  (GTT)n#Simple          1 GTTGTTGTTGTTGTTGTTGTTGT-TGTTGTTGT-TGTTGTTGTTGTTGTT 48
+
+  ChrC_C_glabra     202942 G 202942
+                            
+  (GTT)n#Simple         49 G 49
+
+Matrix = Unknown
+Transitions / transversions = 2.50 (5/2)
+Gap_init rate = 0.08 (4 / 48), avg. gap size = 1.00 (4 / 4)
+
+30 32.21 0.00 0.00 ChrC_C_glabrata_CBS138 203399 203505 (391021) (GTACTA)n#Simple_repeat 1 107 (0) m_b4s252i9
+
+  ChrC_C_glabra     203399 GTACTTGTAGTACTTGTAGTACTTGTAGTACTAATACTACTGGCACTAGT 203448
+                                v   v  v vv       v   v  v  v  v    i i      
+  (GTACTA)n#Sim          1 GTACTAGTACTAGTACTAGTACTAGTACTAGTACTAGTACTAGTACTAGT 50
+
+  ChrC_C_glabra     203449 GCCAGTAGTATTAGTTGTAGTTGTACTAGTATTAGTATTTCCACTAGTAA 203498
+                           i i    v  v  v v   v v         i     i vvi       v
+  (GTACTA)n#Sim         51 ACTAGTACTAGTACTAGTACTAGTACTAGTACTAGTACTAGTACTAGTAC 100
+
+  ChrC_C_glabra     203499 TGTTACT 203505
+                            iv    
+  (GTACTA)n#Sim        101 TAGTACT 107
+
+Matrix = Unknown
+Transitions / transversions = 0.40 (8/20)
+Gap_init rate = 0.00 (0 / 106), avg. gap size = 0.0 (0 / 0)
+
+18 27.78 0.00 0.00 ChrC_C_glabrata_CBS138 203782 203837 (390689) (AGCGC)n#Simple_repeat 1 56 (0) m_b4s252i10
+
+  ChrC_C_glabra     203782 AGCGAAGCACAGAGCAGCGAAGCACAGAGCAGCGAAGCACACAGCAAAGC 203831
+                               v   i   v      v   i   v      v   i  vv   iv  
+  (AGCGC)n#Simp          1 AGCGCAGCGCAGCGCAGCGCAGCGCAGCGCAGCGCAGCGCAGCGCAGCGC 50
+
+  ChrC_C_glabra     203832 AGAGCA 203837
+                             v   
+  (AGCGC)n#Simp         51 AGCGCA 56
+
+Matrix = Unknown
+Transitions / transversions = 0.44 (4/9)
+Gap_init rate = 0.00 (0 / 55), avg. gap size = 0.0 (0 / 0)
+
+33 27.50 0.00 0.00 ChrC_C_glabrata_CBS138 204295 204386 (390140) (AAGTAC)n#Simple_repeat 1 92 (0) m_b4s252i11
+
+  ChrC_C_glabra     204295 AAGCACAGGTATAAGTGCAAGTGCAAGTACAATTGCAAGTACAATTGCAA 204344
+                              i   i   i    i     i         v i         v i   
+  (AAGTAC)n#Sim          1 AAGTACAAGTACAAGTACAAGTACAAGTACAAGTACAAGTACAAGTACAA 50
+
+  ChrC_C_glabra     204345 TTACTACTACAAGCACAACCACAACCACAACCACAATAACAA 204386
+                           v   v v      i    vi    vi    vi    vv    
+  (AAGTAC)n#Sim         51 GTACAAGTACAAGTACAAGTACAAGTACAAGTACAAGTACAA 92
+
+Matrix = Unknown
+Transitions / transversions = 1.10 (11/10)
+Gap_init rate = 0.00 (0 / 91), avg. gap size = 0.0 (0 / 0)
+
+17 13.72 0.00 0.00 ChrC_C_glabrata_CBS138 209709 209740 (384786) (GAGGAA)n#Simple_repeat 1 32 (0) m_b4s252i12
+
+  ChrC_C_glabra     209709 GACGATGAAGAGGAGGAAGAGGAAGAGGAAGA 209740
+                             v  v  i  i                    
+  (GAGGAA)n#Sim          1 GAGGAAGAGGAAGAGGAAGAGGAAGAGGAAGA 32
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/2)
+Gap_init rate = 0.00 (0 / 31), avg. gap size = 0.0 (0 / 0)
+
+12 26.42 3.23 3.23 ChrC_C_glabrata_CBS138 215531 215592 (378934) (GAGCAA)n#Simple_repeat 1 62 (0) m_b4s252i13
+
+  ChrC_C_glabra     215531 GAGGAAGAAGACAAGCAAG-GCAAGAGAGCCAGAG-AAGAGTTTGAGAAG 215578
+                              v    iv vi      -  - -     v    -     ivv   v i
+  (GAGCAA)n#Sim          1 GAGCAAGAGCAAGAGCAAGAGC-A-AGAGCAAGAGCAAGAGCAAGAGCAA 48
+
+  ChrC_C_glabra     215579 GATAAAGAGCAAGA 215592
+                             vv          
+  (GAGCAA)n#Sim         49 GAGCAAGAGCAAGA 62
+
+Matrix = Unknown
+Transitions / transversions = 0.44 (4/9)
+Gap_init rate = 0.07 (4 / 61), avg. gap size = 1.00 (4 / 4)
+
+19 10.01 0.00 0.00 ChrC_C_glabrata_CBS138 217376 217407 (377119) (AAGCAC)n#Simple_repeat 1 32 (0) m_b5s252i1
+
+  ChrC_C_glabra     217376 AAGCTTAAGCACTAGCACAAGCACAAGCACAA 217407
+                               vi      v                   
+  (AAGCAC)n#Sim          1 AAGCACAAGCACAAGCACAAGCACAAGCACAA 32
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (1/2)
+Gap_init rate = 0.00 (0 / 31), avg. gap size = 0.0 (0 / 0)
+
+15 21.42 1.92 3.92 ChrC_C_glabrata_CBS138 222243 222294 (372232) (ATATA)n#Simple_repeat 1 51 (0) m_b5s252i2
+
+  ChrC_C_glabra     222243 ATATTATATAAAAT-ATATCCTATAATTATGACATAGTAGAAAACTAATA 222291
+                               v      v  -    vv     -   i i   i  v  v -     
+  (ATATA)n#Simp          1 ATATAATATAATATAATATAATATAA-TATAATATAATATAATA-TAATA 48
+
+  ChrC_C_glabra     222292 TAA 222294
+                              
+  (ATATA)n#Simp         49 TAA 51
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (3/6)
+Gap_init rate = 0.06 (3 / 51), avg. gap size = 1.00 (3 / 3)
+
+12 13.86 0.00 0.00 ChrC_C_glabrata_CBS138 222466 222489 (372037) (AGC)n#Simple_repeat 1 24 (0) m_b5s252i3
+
+  ChrC_C_glabra     222466 AGCAGCAGCGGCACCAGCAGTAGC 222489
+                                    i   v      i   
+  (AGC)n#Simple          1 AGCAGCAGCAGCAGCAGCAGCAGC 24
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (2/1)
+Gap_init rate = 0.00 (0 / 23), avg. gap size = 0.0 (0 / 0)
+
+13 8.72 4.00 0.00 ChrC_C_glabrata_CBS138 227026 227050 (367476) (AAGAT)n#Simple_repeat 1 26 (0) m_b5s252i4
+
+  ChrC_C_glabra     227026 AAGACAAGATAA-ATAAGATAAAATA 227050
+                               i       -         i   
+  (AAGAT)n#Simp          1 AAGATAAGATAAGATAAGATAAGATA 26
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/0)
+Gap_init rate = 0.04 (1 / 24), avg. gap size = 1.00 (1 / 1)
+
+26 0.00 3.03 3.03 ChrC_C_glabrata_CBS138 229693 229725 (364801) (TGTGTTT)n#Simple_repeat 1 33 (0) c_b5s251i0
+
+  ChrC_C_glabra     229693 TGTGTTTTGTGTTTTGTGTTTT-TGTGTTTGTGT 229725
+                                                 -   -       
+  (TGTGTTT)n#Si          1 TGTGTTTTGTGTTTTGTGTTTTGTGT-TTTGTGT 33
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.06 (2 / 32), avg. gap size = 1.00 (2 / 2)
+
+29 4.88 2.22 2.22 ChrC_C_glabrata_CBS138 230281 230325 (364201) (CGCTGTGGG)n#Simple_repeat 1 45 (0) c_b5s251i1
+
+  ChrC_C_glabra     230281 CGCTGTGGGCGCTGTGGGCGCTGTGGGTGCTGCT-AGCGCTGTGGG 230325
+                                                      i    - -i          
+  (CGCTGTGGG)n#          1 CGCTGTGGGCGCTGTGGGCGCTGTGGGCGCTG-TGGGCGCTGTGGG 45
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/0)
+Gap_init rate = 0.05 (2 / 44), avg. gap size = 1.00 (2 / 2)
+
+12 5.48 0.00 0.00 ChrC_C_glabrata_CBS138 237528 237546 (356980) (TTC)n#Simple_repeat 1 19 (0) m_b5s252i5
+
+  ChrC_C_glabra     237528 TTCTTATTCTTCTTCTTCT 237546
+                                v             
+  (TTC)n#Simple          1 TTCTTCTTCTTCTTCTTCT 19
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/1)
+Gap_init rate = 0.00 (0 / 18), avg. gap size = 0.0 (0 / 0)
+
+15 9.12 0.00 0.00 ChrC_C_glabrata_CBS138 241202 241225 (353301) (ATT)n#Simple_repeat 1 24 (0) m_b5s252i6
+
+  ChrC_C_glabra     241202 ATTATTATTACTATTGTTATTATT 241225
+                                     i    i        
+  (ATT)n#Simple          1 ATTATTATTATTATTATTATTATT 24
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/0)
+Gap_init rate = 0.00 (0 / 23), avg. gap size = 0.0 (0 / 0)
+
+16 13.25 0.00 0.00 ChrC_C_glabrata_CBS138 247340 247364 (347162) (AT)n#Simple_repeat 1 25 (0) m_b5s252i7
+
+  ChrC_C_glabra     247340 ATTTATATATATATATATTTTTATA 247364
+                             v               v v    
+  (AT)n#Simple_          1 ATATATATATATATATATATATATA 25
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/3)
+Gap_init rate = 0.00 (0 / 24), avg. gap size = 0.0 (0 / 0)
+
+18 19.56 1.79 3.64 ChrC_C_glabrata_CBS138 250382 250437 (344089) (AATAAA)n#Simple_repeat 1 55 (0) m_b5s252i8
+
+  ChrC_C_glabra     250382 AATAAAAATAAAAAT-AAAATCTAATTAAAATCATCAAAACAAATGCAAT 250430
+                                          -     vv  v     --  v    i   vii  v
+  (AATAAA)n#Sim          1 AATAAAAATAAAAATAAAAATAAAAATAAAA--ATAAAAATAAAAATAAA 48
+
+  ChrC_C_glabra     250431 AATAAAA 250437
+                                  
+  (AATAAA)n#Sim         49 AATAAAA 55
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (3/6)
+Gap_init rate = 0.05 (3 / 55), avg. gap size = 1.00 (3 / 3)
+
+13 21.35 5.17 3.39 ChrC_C_glabrata_CBS138 250382 250439 (344087) (AATAA)n#Simple_repeat 1 59 (0) m_b5s252i9
+
+  ChrC_C_glabra     250382 AATAAAAATAAAAATAAAATCTAATTAAA-ATCATCAAAACAAATGCAAT 250430
+                              -     -          vv   v   - vv  v   vv    iv   
+  (AATAA)n#Simp          1 AAT-AAAAT-AAAATAAAATAAAATAAAATAAAATAAAATAAAATAAAAT 48
+
+  ChrC_C_glabra     250431 --AATAAAATA 250439
+                           --         
+  (AATAA)n#Simp         49 AAAATAAAATA 59
+
+Matrix = Unknown
+Transitions / transversions = 0.11 (1/9)
+Gap_init rate = 0.07 (4 / 57), avg. gap size = 1.25 (5 / 4)
+
+13 22.07 0.00 0.00 ChrC_C_glabrata_CBS138 253127 253158 (341368) (TCA)n#Simple_repeat 1 32 (0) m_b5s252i10
+
+  ChrC_C_glabra     253127 TCATCATTAATTTTATCATTATCATCATCATC 253158
+                                  i viv i     i            
+  (TCA)n#Simple          1 TCATCATCATCATCATCATCATCATCATCATC 32
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (4/2)
+Gap_init rate = 0.00 (0 / 31), avg. gap size = 0.0 (0 / 0)
+
+28 7.90 0.00 0.00 ChrC_C_glabrata_CBS138 253223 253262 (341264) (TCT)n#Simple_repeat 1 40 (0) c_b5s251i2
+
+  ChrC_C_glabra     253223 TCTTCTTCTTCTTCTTCTTCTTCATCCTCGTCTTCTTCTT 253262
+                                                  v  i  v          
+  (TCT)n#Simple          1 TCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTT 40
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (1/2)
+Gap_init rate = 0.00 (0 / 39), avg. gap size = 0.0 (0 / 0)
+
+18 31.83 1.27 1.27 ChrC_C_glabrata_CBS138 254722 254800 (339726) (GAA)n#Simple_repeat 1 79 (0) m_b5s252i11
+
+  ChrC_C_glabra     254722 GATGAGGAAGATGAGGACGAAGAAGACGGGGACG-AGAAGAGCACCAAGA 254770
+                             v  i     v  i  v        v ii  v -      iv vv    
+  (GAA)n#Simple          1 GAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGA 50
+
+  ChrC_C_glabra     254771 ATAAGAAACAGAGCAAGAATAAAGAACAAG 254800
+                            v     iv   iv     -i     v   
+  (GAA)n#Simple         51 AGAAGAAGAAGAAGAAGAA-GAAGAAGAAG 79
+
+Matrix = Unknown
+Transitions / transversions = 0.67 (8/12)
+Gap_init rate = 0.03 (2 / 78), avg. gap size = 1.00 (2 / 2)
+
+14 14.08 7.84 3.77 ChrC_C_glabrata_CBS138 260175 260225 (334301) (ATTTTC)n#Simple_repeat 1 53 (0) m_b5s252i12
+
+  ChrC_C_glabra     260175 ATTTTCATTTTCATTTT-A-GTTC-TTTGCATATAATCTTTTTC-TTTAC 260220
+                                            - -v   -   v   - -v  v     -   v 
+  (ATTTTC)n#Sim          1 ATTTTCATTTTCATTTTCATTTTCATTTTCAT-T-TTCATTTTCATTTTC 48
+
+  ChrC_C_glabra     260221 AATTT 260225
+                            v   
+  (ATTTTC)n#Sim         49 ATTTT 53
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/6)
+Gap_init rate = 0.12 (6 / 50), avg. gap size = 1.00 (6 / 6)
+
+13 23.27 0.00 6.25 ChrC_C_glabrata_CBS138 268119 268169 (326357) (ATTT)n#Simple_repeat 1 48 (0) m_b5s252i13
+
+  ChrC_C_glabra     268119 ATTTTTTTTTTTATTTGTGGTATTTATATATTAGTATATAAATATTTTTT 268168
+                               v   v       i -v       v    --   v  vv     v  
+  (ATTT)n#Simpl          1 ATTTATTTATTTATTTAT-TTATTTATTTATT--TATTTATTTATTTATT 47
+
+  ChrC_C_glabra     268169 T 268169
+                            
+  (ATTT)n#Simpl         48 T 48
+
+Matrix = Unknown
+Transitions / transversions = 0.12 (1/8)
+Gap_init rate = 0.06 (3 / 50), avg. gap size = 1.00 (3 / 3)
+
+32 5.32 0.00 0.00 ChrC_C_glabrata_CBS138 270156 270194 (324332) (TGCTG)n#Simple_repeat 1 39 (0) c_b5s251i3
+
+  ChrC_C_glabra     270156 TGCTGTGCAATGCTGTGCTGTGCTGTGCTGTGCTGTGCT 270194
+                                   vi                             
+  (TGCTG)n#Simp          1 TGCTGTGCTGTGCTGTGCTGTGCTGTGCTGTGCTGTGCT 39
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/1)
+Gap_init rate = 0.00 (0 / 38), avg. gap size = 0.0 (0 / 0)
+
+18 20.94 0.00 0.00 ChrC_C_glabrata_CBS138 270226 270269 (324257) (GTAATG)n#Simple_repeat 1 44 (0) m_b5s252i14
+
+  ChrC_C_glabra     270226 GTAATGGTATCGGTGTTGGTAATGGTGTTGGTGATGGTACTGGT 270269
+                                    vi   iv          iv    i      v    
+  (GTAATG)n#Sim          1 GTAATGGTAATGGTAATGGTAATGGTAATGGTAATGGTAATGGT 44
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (4/4)
+Gap_init rate = 0.00 (0 / 43), avg. gap size = 0.0 (0 / 0)
+
+19 29.36 1.43 0.00 ChrC_C_glabrata_CBS138 272682 272751 (321775) (TTGGAC)n#Simple_repeat 1 71 (0) m_b6s252i1
+
+  ChrC_C_glabra     272682 TTGGACCTGCATATGCTC-TGGACTTGGCCTTGGACTGTGTCTTGGCCTT 272730
+                                 i  v iv  vv -         v        vv v     v   
+  (TTGGAC)n#Sim          1 TTGGACTTGGACTTGGACTTGGACTTGGACTTGGACTTGGACTTGGACTT 50
+
+  ChrC_C_glabra     272731 AGCCTTGGGTTTGCTCTTGGA 272751
+                           i v     ii   vv      
+  (TTGGAC)n#Sim         51 GGACTTGGACTTGGACTTGGA 71
+
+Matrix = Unknown
+Transitions / transversions = 0.42 (5/12)
+Gap_init rate = 0.01 (1 / 69), avg. gap size = 1.00 (1 / 1)
+
+13 26.79 1.75 3.57 ChrC_C_glabrata_CBS138 272838 272894 (321632) (TTGTT)n#Simple_repeat 1 56 (0) m_b6s252i2
+
+  ChrC_C_glabra     272838 TTGCTTTCTTTTGTTTT-TATGGTAGTTGTATTTTATTGTATTTTTCTTA 272886
+                              i   v         - v v  -v    v  v v    -   v i  i
+  (TTGTT)n#Simp          1 TTGTTTTGTTTTGTTTTGTTTTGT-TTTGTTTTGTTTTGT-TTTGTTTTG 48
+
+  ChrC_C_glabra     272887 TTTGGTTT 272894
+                              v    
+  (TTGTT)n#Simp         49 TTTTGTTT 56
+
+Matrix = Unknown
+Transitions / transversions = 0.33 (3/9)
+Gap_init rate = 0.05 (3 / 56), avg. gap size = 1.00 (3 / 3)
+
+21 14.07 0.00 0.00 ChrC_C_glabrata_CBS138 275399 275437 (319089) (TGACGA)n#Simple_repeat 1 39 (0) m_b6s252i3
+
+  ChrC_C_glabra     275399 TGATGAAGAAGATGACGATGACGCTGACGATGATGATGA 275437
+                              i  v  v             v         i     
+  (TGACGA)n#Sim          1 TGACGATGACGATGACGATGACGATGACGATGACGATGA 39
+
+Matrix = Unknown
+Transitions / transversions = 0.67 (2/3)
+Gap_init rate = 0.00 (0 / 38), avg. gap size = 0.0 (0 / 0)
+
+19 17.29 0.00 0.00 ChrC_C_glabrata_CBS138 275399 275437 (319089) (TGA)n#Simple_repeat 1 39 (0) m_b6s252i4
+
+  ChrC_C_glabra     275399 TGATGAAGAAGATGACGATGACGCTGACGATGATGATGA 275437
+                                 v  v     i     i v   i           
+  (TGA)n#Simple          1 TGATGATGATGATGATGATGATGATGATGATGATGATGA 39
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (3/3)
+Gap_init rate = 0.00 (0 / 38), avg. gap size = 0.0 (0 / 0)
+
+15 29.03 1.67 1.67 ChrC_C_glabrata_CBS138 275534 275593 (318933) (TGA)n#Simple_repeat 1 60 (0) m_b6s252i5
+
+  ChrC_C_glabra     275534 TGATGACCTTTATGATGATGAGGACTTTGATGAGGAT-ATGAATTACTAT 275582
+                                 ivv v          v  ivv      v   -   -  v iv  
+  (TGA)n#Simple          1 TGATGATGATGATGATGATGATGATGATGATGATGATGATG-ATGATGAT 49
+
+  ChrC_C_glabra     275583 GATGAAAATGA 275593
+                                vi    
+  (TGA)n#Simple         50 GATGATGATGA 60
+
+Matrix = Unknown
+Transitions / transversions = 0.40 (4/10)
+Gap_init rate = 0.03 (2 / 59), avg. gap size = 1.00 (2 / 2)
+
+27 21.15 3.95 0.00 ChrC_C_glabrata_CBS138 275809 275884 (318642) (ATGAAG)n#Simple_repeat 1 79 (0) m_b6s252i6
+
+  ChrC_C_glabra     275809 ATGATGATGACGAATTCGATGAGGATGAAGAGGAAGGTGGAGATGACAAT 275858
+                               v     v  vvvv     i        v    i  i      vi  
+  (ATGAAG)n#Sim          1 ATGAAGATGAAGATGAAGATGAAGATGAAGATGAAGATGAAGATGAAGAT 50
+
+  ChrC_C_glabra     275859 GATGAAGAAGATG-AGAT--AGATGAAGA 275884
+                             v  v       -    --         
+  (ATGAAG)n#Sim         51 GAAGATGAAGATGAAGATGAAGATGAAGA 79
+
+Matrix = Unknown
+Transitions / transversions = 0.40 (4/10)
+Gap_init rate = 0.03 (2 / 75), avg. gap size = 1.50 (3 / 2)
+
+17 0.00 4.17 0.00 ChrC_C_glabrata_CBS138 282448 282471 (312055) (TTC)n#Simple_repeat 1 25 (0) m_b6s252i7
+
+  ChrC_C_glabra     282448 TTCTTCTTCTTC-TCTTCTTCTTCT 282471
+                                       -            
+  (TTC)n#Simple          1 TTCTTCTTCTTCTTCTTCTTCTTCT 25
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.04 (1 / 23), avg. gap size = 1.00 (1 / 1)
+
+17 5.48 10.53 0.00 ChrC_C_glabrata_CBS138 283323 283360 (311166) (TAATAG)n#Simple_repeat 1 42 (0) m_b6s252i8
+
+  ChrC_C_glabra     283323 TAAGAG-AA-AGTAATAGTAATTGTAATAGT-ATA-TAATAG 283360
+                              v  -  -            v        -   -      
+  (TAATAG)n#Sim          1 TAATAGTAATAGTAATAGTAATAGTAATAGTAATAGTAATAG 42
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/2)
+Gap_init rate = 0.11 (4 / 37), avg. gap size = 1.00 (4 / 4)
+
+14 9.32 0.00 0.00 ChrC_C_glabrata_CBS138 286986 287008 (307518) (AAG)n#Simple_repeat 1 23 (0) m_b6s252i9
+
+  ChrC_C_glabra     286986 AAGAAGAAGAACAAGAAGAACAA 287008
+                                      v        v  
+  (AAG)n#Simple          1 AAGAAGAAGAAGAAGAAGAAGAA 23
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/2)
+Gap_init rate = 0.00 (0 / 22), avg. gap size = 0.0 (0 / 0)
+
+24 11.71 0.00 4.17 ChrC_C_glabrata_CBS138 287950 287999 (306527) (CCAATCC)n#Simple_repeat 1 48 (0) m_b6s252i10
+
+  ChrC_C_glabra     287950 CCAATGCCCACTCCTTCAATCCCCAATCACCAGTCCCCAATCCCTCAATC 287999
+                                v    v   -i            v   i           -     
+  (CCAATCC)n#Si          1 CCAATCCCCAATCC-CCAATCCCCAATCCCCAATCCCCAATCCC-CAATC 48
+
+Matrix = Unknown
+Transitions / transversions = 0.67 (2/3)
+Gap_init rate = 0.04 (2 / 49), avg. gap size = 1.00 (2 / 2)
+
+15 0.00 0.00 0.00 ChrC_C_glabrata_CBS138 288057 288073 (306453) (GT)n#Simple_repeat 1 17 (0) m_b6s252i11
+
+  ChrC_C_glabra     288057 GTGTGTGTGTGTGTGTG 288073
+                                            
+  (GT)n#Simple_          1 GTGTGTGTGTGTGTGTG 17
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.00 (0 / 16), avg. gap size = 0.0 (0 / 0)
+
+17 12.68 0.00 0.00 ChrC_C_glabrata_CBS138 288597 288622 (305904) (T)n#Simple_repeat 1 26 (0) m_b6s252i12
+
+  ChrC_C_glabra     288597 TTTTTTTGTTTCTTTTTTTTCTTTTT 288622
+                                  v   i        i     
+  (T)n#Simple_r          1 TTTTTTTTTTTTTTTTTTTTTTTTTT 26
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (2/1)
+Gap_init rate = 0.00 (0 / 25), avg. gap size = 0.0 (0 / 0)
+
+13 16.11 12.50 1.41 ChrC_C_glabrata_CBS138 289095 289158 (305368) (TTTCTC)n#Simple_repeat 1 71 (0) m_b6s252i13
+
+  ChrC_C_glabra     289095 TTTCTC-TT-T-TTTCAGCTACTCTTACTTCTTAGTC-TTC-CTTT-TCT 289138
+                                 -  - -    vvi v     v -    vv  -   -    -   
+  (TTTCTC)n#Sim          1 TTTCTCTTTCTCTTTCTCTTTCTCTTTC-TCTTTCTCTTTCTCTTTCTCT 49
+
+  ChrC_C_glabra     289139 TT-T-TTTCGCTCTCTCTTTCT 289158
+                             - -    v  i         
+  (TTTCTC)n#Sim         50 TTCTCTTTCTCTTTCTCTTTCT 71
+
+Matrix = Unknown
+Transitions / transversions = 0.29 (2/7)
+Gap_init rate = 0.14 (9 / 63), avg. gap size = 1.00 (9 / 9)
+
+12 17.31 2.22 6.98 ChrC_C_glabrata_CBS138 289114 289158 (305368) (TCTT)n#Simple_repeat 1 43 (0) m_b6s252i14
+
+  ChrC_C_glabra     289114 TCTTAC-TTCTTAGTCTTCCTTTTCTTTTTTTCGCTCTCTCTTTCT 289158
+                               v -     --    i -       i    vi   i       
+  (TCTT)n#Simpl          1 TCTTTCTTTCTT--TCTTTC-TTTCTTTCTTTCTTTCTTTCTTTCT 43
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (4/2)
+Gap_init rate = 0.09 (4 / 44), avg. gap size = 1.00 (4 / 4)
+
+45 0.00 0.00 0.00 ChrC_C_glabrata_CBS138 289369 289409 (305117) (TTTGGTT)n#Simple_repeat 1 41 (0) c_b6s251i1
+
+  ChrC_C_glabra     289369 TTTGGTTTTTGGTTTTTGGTTTTTGGTTTTTGGTTTTTGGT 289409
+                                                                    
+  (TTTGGTT)n#Si          1 TTTGGTTTTTGGTTTTTGGTTTTTGGTTTTTGGTTTTTGGT 41
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.00 (0 / 40), avg. gap size = 0.0 (0 / 0)
+
+12 14.15 3.03 3.03 ChrC_C_glabrata_CBS138 289661 289693 (304833) (AAGGTA)n#Simple_repeat 1 33 (0) m_b6s252i15
+
+  ChrC_C_glabra     289661 AAGGTAAAGAGGAAGGTAAAGAGGAAA-GTAAAG 289693
+                                    ivi         - v   -      
+  (AAGGTA)n#Sim          1 AAGGTAAAGGTAAAGGTAAAG-GTAAAGGTAAAG 33
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/2)
+Gap_init rate = 0.06 (2 / 32), avg. gap size = 1.00 (2 / 2)
+
+23 22.78 0.00 3.12 ChrC_C_glabrata_CBS138 322108 322173 (272353) (ATTTT)n#Simple_repeat 1 64 (0) m_b6s252i16
+
+  ChrC_C_glabra     322108 ATTTTGTTCAATCTTGTCTTGTTTTATTGTATTTCTTGTTTTATTTTATT 322157
+                                i  iv  i  i i  i       v  -  -  i            
+  (ATTTT)n#Simp          1 ATTTTATTTTATTTTATTTTATTTTATTTTA-TT-TTATTTTATTTTATT 48
+
+  ChrC_C_glabra     322158 ATATTCTATTTGATTT 322173
+                           v    i     v    
+  (ATTTT)n#Simp         49 TTATTTTATTTTATTT 64
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (8/4)
+Gap_init rate = 0.03 (2 / 65), avg. gap size = 1.00 (2 / 2)
+
+35 0.00 0.00 0.00 ChrC_C_glabrata_CBS138 322509 322540 (271986) (CATTGT)n#Simple_repeat 1 32 (0) c_b6s251i2
+
+  ChrC_C_glabra     322509 CATTGTCATTGTCATTGTCATTGTCATTGTCA 322540
+                                                           
+  (CATTGT)n#Sim          1 CATTGTCATTGTCATTGTCATTGTCATTGTCA 32
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.00 (0 / 31), avg. gap size = 0.0 (0 / 0)
+
+13 9.32 0.00 0.00 ChrC_C_glabrata_CBS138 323294 323316 (271210) (GTGA)n#Simple_repeat 1 23 (0) m_b6s252i17
+
+  ChrC_C_glabra     323294 GTGAGTGTGTGAGTGTGTGAGTG 323316
+                                  v       v       
+  (GTGA)n#Simpl          1 GTGAGTGAGTGAGTGAGTGAGTG 23
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/2)
+Gap_init rate = 0.00 (0 / 22), avg. gap size = 0.0 (0 / 0)
+
+37 6.53 0.00 0.00 ChrC_C_glabrata_CBS138 323322 323369 (271157) (ACGTGTT)n#Simple_repeat 1 48 (0) c_b6s251i3
+
+  ChrC_C_glabra     323322 ACGTGTTACGTGTTACGTGTTGCGTGTTACGTGTAACGTGTAACGTGT 323369
+                                                i            v      v      
+  (ACGTGTT)n#Si          1 ACGTGTTACGTGTTACGTGTTACGTGTTACGTGTTACGTGTTACGTGT 48
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (1/2)
+Gap_init rate = 0.00 (0 / 47), avg. gap size = 0.0 (0 / 0)
+
+11 24.01 2.56 0.00 ChrC_C_glabrata_CBS138 325382 325420 (269106) (TACTTAT)n#Simple_repeat 1 40 (0) m_b7s252i1
+
+  ChrC_C_glabra     325382 TAGTTTTTATTTATTACTTATAAATTAATA-GCATTACTT 325420
+                             v  v   i           v v   v  -vi       
+  (TACTTAT)n#Si          1 TACTTATTACTTATTACTTATTACTTATTACTTATTACTT 40
+
+Matrix = Unknown
+Transitions / transversions = 0.33 (2/6)
+Gap_init rate = 0.03 (1 / 38), avg. gap size = 1.00 (1 / 1)
+
+15 23.51 0.00 0.00 ChrC_C_glabrata_CBS138 328817 328856 (265670) (CACAGC)n#Simple_repeat 1 40 (0) m_b7s252i2
+
+  ChrC_C_glabra     328817 CAGAGCCAGAGCCAGAGCCAGAGCGACAGCGACAACGACA 328856
+                             v     v     v     v   v     v   i v   
+  (CACAGC)n#Sim          1 CACAGCCACAGCCACAGCCACAGCCACAGCCACAGCCACA 40
+
+Matrix = Unknown
+Transitions / transversions = 0.14 (1/7)
+Gap_init rate = 0.00 (0 / 39), avg. gap size = 0.0 (0 / 0)
+
+21 22.31 0.00 0.00 ChrC_C_glabrata_CBS138 329036 329087 (265439) (GATGGC)n#Simple_repeat 1 52 (0) m_b7s252i3
+
+  ChrC_C_glabra     329036 GATGGCGATCGCGATGGCGATGCAGATGCCACTGGCGATGTCGCTGCCAA 329085
+                                    v            vv    v iv        v  v  v i 
+  (GATGGC)n#Sim          1 GATGGCGATGGCGATGGCGATGGCGATGGCGATGGCGATGGCGATGGCGA 50
+
+  ChrC_C_glabra     329086 TG 329087
+                             
+  (GATGGC)n#Sim         51 TG 52
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (2/8)
+Gap_init rate = 0.00 (0 / 51), avg. gap size = 0.0 (0 / 0)
+
+19 13.10 1.67 8.93 ChrC_C_glabrata_CBS138 330700 330759 (263767) (ATAGAAT)n#Simple_repeat 1 56 (0) m_b7s252i4
+
+  ChrC_C_glabra     330700 ATAGATATGATAGACAGTATTTAAAATACAATATAGAATA-AGCAATATA 330748
+                                -  -     - -   vv  v   v           -  -      
+  (ATAGAAT)n#Si          1 ATAGA-AT-ATAGA-A-TATAGAATATAGAATATAGAATATAG-AATATA 45
+
+  ChrC_C_glabra     330749 TAATATACAAT 330759
+                           v      v   
+  (ATAGAAT)n#Si         46 GAATATAGAAT 56
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/6)
+Gap_init rate = 0.10 (6 / 59), avg. gap size = 1.00 (6 / 6)
+
+12 27.68 0.00 0.00 ChrC_C_glabrata_CBS138 332393 332431 (262095) (GAC)n#Simple_repeat 1 39 (0) m_b7s252i5
+
+  ChrC_C_glabra     332393 GACGACGACGATGACGAGGATGAGGATGCGGAGGATGAC 332431
+                                      i     v  i  v  i vv  v  i   
+  (GAC)n#Simple          1 GACGACGACGACGACGACGACGACGACGACGACGACGAC 39
+
+Matrix = Unknown
+Transitions / transversions = 0.80 (4/5)
+Gap_init rate = 0.00 (0 / 38), avg. gap size = 0.0 (0 / 0)
+
+16 20.52 0.00 0.00 ChrC_C_glabrata_CBS138 332393 332431 (262095) (GACGAG)n#Simple_repeat 1 39 (0) m_b7s252i6
+
+  ChrC_C_glabra     332393 GACGACGACGATGACGAGGATGAGGATGCGGAGGATGAC 332431
+                                v     v        i     i v   v  v   
+  (GACGAG)n#Sim          1 GACGAGGACGAGGACGAGGACGAGGACGAGGACGAGGAC 39
+
+Matrix = Unknown
+Transitions / transversions = 0.40 (2/5)
+Gap_init rate = 0.00 (0 / 38), avg. gap size = 0.0 (0 / 0)
+
+17 16.95 2.38 2.38 ChrC_C_glabrata_CBS138 354870 354911 (239615) (TCC)n#Simple_repeat 1 42 (0) m_b7s252i7
+
+  ChrC_C_glabra     354870 TCCCCCTCCTCC-CCTCCCCCTCCTCCCTCCTTATCGTTCTCC 354911
+                              i        -     i      -      iv  v i    
+  (TCC)n#Simple          1 TCCTCCTCCTCCTCCTCCTCCTCCT-CCTCCTCCTCCTCCTCC 42
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (4/2)
+Gap_init rate = 0.05 (2 / 41), avg. gap size = 1.00 (2 / 2)
+
+38 7.80 0.00 0.00 ChrC_C_glabrata_CBS138 355145 355198 (239328) (TCACAGTGGT)n#Simple_repeat 1 54 (0) c_b7s251i1
+
+  ChrC_C_glabra     355145 TCACAGTGGTTCATAGTGGTTCACTCTGCTTCACAGTGGTTCACAGTGGT 355194
+                                        i          vv  v                     
+  (TCACAGTGGT)n          1 TCACAGTGGTTCACAGTGGTTCACAGTGGTTCACAGTGGTTCACAGTGGT 50
+
+  ChrC_C_glabra     355195 TCAC 355198
+                               
+  (TCACAGTGGT)n         51 TCAC 54
+
+Matrix = Unknown
+Transitions / transversions = 0.33 (1/3)
+Gap_init rate = 0.00 (0 / 53), avg. gap size = 0.0 (0 / 0)
+
+39 4.55 0.00 0.00 ChrC_C_glabrata_CBS138 356676 356721 (237805) (GTTTCACATA)n#Simple_repeat 1 46 (0) c_b7s251i2
+
+  ChrC_C_glabra     356676 GTTTCACATAGTTTCACATAGTTTCACATGGTTTCACATGGTTTCA 356721
+                                                        i         i      
+  (GTTTCACATA)n          1 GTTTCACATAGTTTCACATAGTTTCACATAGTTTCACATAGTTTCA 46
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/0)
+Gap_init rate = 0.00 (0 / 45), avg. gap size = 0.0 (0 / 0)
+
+15 22.65 0.00 2.38 ChrC_C_glabrata_CBS138 359898 359940 (234586) (TTTC)n#Simple_repeat 1 42 (0) m_b7s252i8
+
+  ChrC_C_glabra     359898 TTTTTTGCTTACTTTCTTTCTTTTTTTTCTTCCAATTTTTCTT 359940
+                              i  v   v         -   i      i vv i      
+  (TTTC)n#Simpl          1 TTTCTTTCTTTCTTTCTTTC-TTTCTTTCTTTCTTTCTTTCTT 42
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (4/4)
+Gap_init rate = 0.02 (1 / 42), avg. gap size = 1.00 (1 / 1)
+
+17 8.91 0.00 0.00 ChrC_C_glabrata_CBS138 362291 362314 (232212) (T)n#Simple_repeat 1 24 (0) m_b7s252i9
+
+  ChrC_C_glabra     362291 TTTTTTTTTTTTTATTTTTTTGTT 362314
+                                        v       v  
+  (T)n#Simple_r          1 TTTTTTTTTTTTTTTTTTTTTTTT 24
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/2)
+Gap_init rate = 0.00 (0 / 23), avg. gap size = 0.0 (0 / 0)
+
+13 20.19 3.03 7.94 ChrC_C_glabrata_CBS138 367443 367508 (227018) (TTATT)n#Simple_repeat 1 63 (0) m_b7s252i10
+
+  ChrC_C_glabra     367443 TTATCCTATTTCATTTGTA-TTTATTTAAATTGCATTATTATTATA-TTC 367490
+                               ii     i    -  -       -v   vi   -     v  -  i
+  (TTATT)n#Simp          1 TTATTTTATTTTATTT-TATTTTATTT-TATTTTATT-TTATTTTATTTT 47
+
+  ChrC_C_glabra     367491 ATTAATATTTTCATTATA 367508
+                              -v      -   v  
+  (TTATT)n#Simp         48 ATT-TTATTTT-ATTTTA 63
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (5/5)
+Gap_init rate = 0.11 (7 / 65), avg. gap size = 1.00 (7 / 7)
+
+49 0.00 0.00 0.00 ChrC_C_glabrata_CBS138 367569 367613 (226913) (ATCATCTCTG)n#Simple_repeat 1 45 (0) c_b7s251i3
+
+  ChrC_C_glabra     367569 ATCATCTCTGATCATCTCTGATCATCTCTGATCATCTCTGATCAT 367613
+                                                                        
+  (ATCATCTCTG)n          1 ATCATCTCTGATCATCTCTGATCATCTCTGATCATCTCTGATCAT 45
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.00 (0 / 44), avg. gap size = 0.0 (0 / 0)
+
+62 3.18 0.00 0.00 ChrC_C_glabrata_CBS138 375789 375853 (218673) (CAACAGCAA)n#Simple_repeat 1 65 (0) c_b7s251i4
+
+  ChrC_C_glabra     375789 CAACAGCAACAACAGCAACAACAGCAACAACAGCAGCAACAGCAACAACA 375838
+                                                              i              
+  (CAACAGCAA)n#          1 CAACAGCAACAACAGCAACAACAGCAACAACAGCAACAACAGCAACAACA 50
+
+  ChrC_C_glabra     375839 GCAGCAACAGCAACA 375853
+                              i           
+  (CAACAGCAA)n#         51 GCAACAACAGCAACA 65
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/0)
+Gap_init rate = 0.00 (0 / 64), avg. gap size = 0.0 (0 / 0)
+
+19 19.41 0.00 0.00 ChrC_C_glabrata_CBS138 375879 375919 (218607) (CAG)n#Simple_repeat 1 41 (0) m_b7s252i11
+
+  ChrC_C_glabra     375879 CAGCAGAATCAGCAGAATCAGCAGCAGCAACAACAGCAACA 375919
+                                 v v      v v           i  i     i  
+  (CAG)n#Simple          1 CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCA 41
+
+Matrix = Unknown
+Transitions / transversions = 0.75 (3/4)
+Gap_init rate = 0.00 (0 / 40), avg. gap size = 0.0 (0 / 0)
+
+14 31.18 0.00 0.00 ChrC_C_glabrata_CBS138 375897 375947 (218579) (CAA)n#Simple_repeat 1 51 (0) m_b7s252i12
+
+  ChrC_C_glabra     375897 CAGCAGCAGCAACAACAGCAACAACTTGGTCAACAACAAATCCCACAACA 375946
+                             i  i  i        i       vvviv         vvv v      
+  (CAA)n#Simple          1 CAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACA 50
+
+  ChrC_C_glabra     375947 A 375947
+                            
+  (CAA)n#Simple         51 A 51
+
+Matrix = Unknown
+Transitions / transversions = 0.62 (5/8)
+Gap_init rate = 0.00 (0 / 50), avg. gap size = 0.0 (0 / 0)
+
+23 13.07 0.00 0.00 ChrC_C_glabrata_CBS138 378118 378159 (216367) (GCACCA)n#Simple_repeat 1 42 (0) m_b8s252i0
+
+  ChrC_C_glabra     378118 GCACCAGCACCAGCACCAGCACCCACATCAGCATCAGAACCA 378159
+                                                  vi  i     i   v    
+  (GCACCA)n#Sim          1 GCACCAGCACCAGCACCAGCACCAGCACCAGCACCAGCACCA 42
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.00 (0 / 41), avg. gap size = 0.0 (0 / 0)
+
+16 21.71 0.00 0.00 ChrC_C_glabrata_CBS138 379081 379112 (215414) (A)n#Simple_repeat 1 32 (0) m_b8s252i1
+
+  ChrC_C_glabra     379081 AAAAAAAAATCATAAAACGAAAAAAATAAAAA 379112
+                                    vv v    vi       v     
+  (A)n#Simple_r          1 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 32
+
+Matrix = Unknown
+Transitions / transversions = 0.20 (1/5)
+Gap_init rate = 0.00 (0 / 31), avg. gap size = 0.0 (0 / 0)
+
+12 29.50 1.49 4.62 ChrC_C_glabrata_CBS138 384309 384375 (210151) (TAA)n#Simple_repeat 1 65 (0) m_b8s252i2
+
+  ChrC_C_glabra     384309 TAGTAACAACTAATAAT-ATAAAGTTAATAATAATTGAAAAAAAAAACAG 384357
+                             i   i  -       -    viv         - i v  v  v  i i
+  (TAA)n#Simple          1 TAATAATAA-TAATAATAATAATAATAATAATAA-TAATAATAATAATAA 48
+
+  ChrC_C_glabra     384358 TGTAGAATAAGTATAATA 384375
+                            -v v     vv      
+  (TAA)n#Simple         49 T-AATAATAATAATAATA 65
+
+Matrix = Unknown
+Transitions / transversions = 0.67 (6/9)
+Gap_init rate = 0.06 (4 / 66), avg. gap size = 1.00 (4 / 4)
+
+12 15.33 5.26 2.56 ChrC_C_glabrata_CBS138 387272 387309 (207217) (TCTC)n#Simple_repeat 1 39 (0) m_b8s252i3
+
+  ChrC_C_glabra     387272 TCTCTCTCTGTCTCAATCTC-CTCTGTCTGCT-TCCCTCT 387309
+                                    v    vv    -    v   -  -  i    
+  (TCTC)n#Simpl          1 TCTCTCTCTCTCTCTCTCTCTCTCTCTCT-CTCTCTCTCT 39
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.08 (3 / 37), avg. gap size = 1.00 (3 / 3)
+
+33 18.58 0.00 0.00 ChrC_C_glabrata_CBS138 392692 392758 (201768) (CTTCTT)n#Simple_repeat 1 67 (0) m_b8s252i4
+
+  ChrC_C_glabra     392692 CTTCTTCTTCCTCTTCTTGCTCTTGTTCTGGCTCTTCCTCTTCCTCTTCT 392741
+                                     i       vi    v    vvi     i     i      
+  (CTTCTT)n#Sim          1 CTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCT 50
+
+  ChrC_C_glabra     392742 TGTTCTTGTTCTTCTTC 392758
+                            v     v         
+  (CTTCTT)n#Sim         51 TCTTCTTCTTCTTCTTC 67
+
+Matrix = Unknown
+Transitions / transversions = 0.83 (5/6)
+Gap_init rate = 0.00 (0 / 66), avg. gap size = 0.0 (0 / 0)
+
+12 13.87 0.00 0.00 ChrC_C_glabrata_CBS138 393140 393163 (201363) (GTC)n#Simple_repeat 1 24 (0) m_b8s252i5
+
+  ChrC_C_glabra     393140 GTCGTCTTCGTCGTCTTCGTCTTC 393163
+                                 v        v     v  
+  (GTC)n#Simple          1 GTCGTCGTCGTCGTCGTCGTCGTC 24
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/3)
+Gap_init rate = 0.00 (0 / 23), avg. gap size = 0.0 (0 / 0)
+
+68 15.16 0.00 0.00 ChrC_C_glabrata_CBS138 394790 394944 (199582) (CAGGCT)n#Simple_repeat 1 155 (0) c_b8s251i0
+
+  ChrC_C_glabra     394790 CAGGCACAGGCCCAGGCCCAAGCACAGGCCCAAGCTCAAGCTCAAGCCCA 394839
+                                v     i     i  i  v     i  i     i     i  i  
+  (CAGGCT)n#Sim          1 CAGGCTCAGGCTCAGGCTCAGGCTCAGGCTCAGGCTCAGGCTCAGGCTCA 50
+
+  ChrC_C_glabra     394840 GGCACAGGCTCAGGCTCAGGCTCAAGCCCAGGCACAGGCTCAGGCACAGG 394889
+                              v                    i  i     v           v    
+  (CAGGCT)n#Sim         51 GGCTCAGGCTCAGGCTCAGGCTCAGGCTCAGGCTCAGGCTCAGGCTCAGG 100
+
+  ChrC_C_glabra     394890 CACAGGCTCAGGCCCAAGCTCAGGCCCAAGCACAGGCTCAGGCTCAGGCT 394939
+                            v           i  i        i  i  v                  
+  (CAGGCT)n#Sim        101 CTCAGGCTCAGGCTCAGGCTCAGGCTCAGGCTCAGGCTCAGGCTCAGGCT 150
+
+  ChrC_C_glabra     394940 CAGGC 394944
+                                
+  (CAGGCT)n#Sim        151 CAGGC 155
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (14/7)
+Gap_init rate = 0.00 (0 / 154), avg. gap size = 0.0 (0 / 0)
+
+18 10.71 9.62 1.79 ChrC_C_glabrata_CBS138 400767 400818 (193708) (AATGTATG)n#Simple_repeat 1 56 (0) m_b8s252i6
+
+  ChrC_C_glabra     400767 AATGTAT-TATGTAT-TATGTAT-AATGTATGAATATATG-TTTTAT-AA 400811
+                                  -v      -v      -           i    -v v   -  
+  (AATGTATG)n#S          1 AATGTATGAATGTATGAATGTATGAATGTATGAATGTATGAATGTATGAA 50
+
+  ChrC_C_glabra     400812 TGTCATG 400818
+                              -   
+  (AATGTATG)n#S         51 TGT-ATG 56
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.12 (6 / 51), avg. gap size = 1.00 (6 / 6)
+
+21 10.19 4.76 0.00 ChrC_C_glabrata_CBS138 400768 400809 (193717) (ATGTATT)n#Simple_repeat 1 44 (0) m_b8s252i7
+
+  ChrC_C_glabra     400768 ATGTATTATGTATTATGTATAATGTATGA-ATA-TATGTTTTAT 400809
+                                               v      v -i  -     v    
+  (ATGTATT)n#Si          1 ATGTATTATGTATTATGTATTATGTATTATGTATTATGTATTAT 44
+
+Matrix = Unknown
+Transitions / transversions = 0.33 (1/3)
+Gap_init rate = 0.05 (2 / 41), avg. gap size = 1.00 (2 / 2)
+
+13 18.81 0.00 0.00 ChrC_C_glabrata_CBS138 407047 407077 (187449) (ATTACA)n#Simple_repeat 1 31 (0) m_b8s252i8
+
+  ChrC_C_glabra     407047 ATTACGATCGCAATTACAATTACAGTAACAA 407077
+                                i  ii              i v    
+  (ATTACA)n#Sim          1 ATTACAATTACAATTACAATTACAATTACAA 31
+
+Matrix = Unknown
+Transitions / transversions = 4.00 (4/1)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+18 32.38 0.00 0.00 ChrC_C_glabrata_CBS138 413556 413620 (180906) (AGA)n#Simple_repeat 1 65 (0) m_b8s252i9
+
+  ChrC_C_glabra     413556 AGAAGAAACGGAGGAAGCAGCAGAAGAGGAAGCAGAAGAAGCAGCGGAGG 413605
+                                  ivi  i    v  v      i    v        v  vi  i 
+  (AGA)n#Simple          1 AGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAG 50
+
+  ChrC_C_glabra     413606 AGGCAGCGGCAGAAG 413620
+                            i v  vi v     
+  (AGA)n#Simple         51 AAGAAGAAGAAGAAG 65
+
+Matrix = Unknown
+Transitions / transversions = 0.89 (8/9)
+Gap_init rate = 0.00 (0 / 64), avg. gap size = 0.0 (0 / 0)
+
+12 18.14 0.00 3.12 ChrC_C_glabrata_CBS138 420395 420427 (174099) (TCCTTC)n#Simple_repeat 1 32 (0) m_b8s252i10
+
+  ChrC_C_glabra     420395 TCCTATCTCGTTATACTTCTCCATCTCCTCCTC 420427
+                               -    v  v v       v      i   
+  (TCCTTC)n#Sim          1 TCCT-TCTCCTTCTCCTTCTCCTTCTCCTTCTC 32
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.03 (1 / 32), avg. gap size = 1.00 (1 / 1)
+
+17 13.62 2.27 4.65 ChrC_C_glabrata_CBS138 438216 438259 (156267) (ATATAG)n#Simple_repeat 1 43 (0) m_b9s252i0
+
+  ChrC_C_glabra     438216 ATATAGATATAGATATGGAAATA-ATATACAGGATAGAAAGTAGA 438259
+                                           i  v   -     v -v     v -    
+  (ATATAG)n#Sim          1 ATATAGATATAGATATAGATATAGATATAGA-TATAGATA-TAGA 43
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.07 (3 / 43), avg. gap size = 1.00 (3 / 3)
+
+12 7.52 6.67 3.23 ChrC_C_glabrata_CBS138 438851 438880 (155646) (TGT)n#Simple_repeat 1 31 (0) m_b9s252i1
+
+  ChrC_C_glabra     438851 TGTTG-TGTT-TTGTTGTTGTTTTTTTTAGTT 438880
+                                -    -           v  v  -   
+  (TGT)n#Simple          1 TGTTGTTGTTGTTGTTGTTGTTGTTGTT-GTT 31
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/2)
+Gap_init rate = 0.10 (3 / 29), avg. gap size = 1.00 (3 / 3)
+
+17 11.72 8.33 1.96 ChrC_C_glabrata_CBS138 439656 439703 (154823) (TAAA)n#Simple_repeat 1 51 (0) m_b9s252i2
+
+  ChrC_C_glabra     439656 TAAA-AAA-AAATACAATAAA-ATAACAACAAATAAATAAAT-AATCAAT 439701
+                               -   -     -      - v vv  i            -   v   
+  (TAAA)n#Simpl          1 TAAATAAATAAATA-AATAAATAAATAAATAAATAAATAAATAAATAAAT 49
+
+  ChrC_C_glabra     439702 AA 439703
+                             
+  (TAAA)n#Simpl         50 AA 51
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.11 (5 / 47), avg. gap size = 1.00 (5 / 5)
+
+13 12.06 8.33 0.00 ChrC_C_glabrata_CBS138 439712 439747 (154779) (GGTAAA)n#Simple_repeat 1 39 (0) m_b9s252i3
+
+  ChrC_C_glabra     439712 GGTAGAGGTAAAGGT---GGTAAAGGTTTGGGTAAAGGT 439747
+                               i          ---         vvi         
+  (GGTAAA)n#Sim          1 GGTAAAGGTAAAGGTAAAGGTAAAGGTAAAGGTAAAGGT 39
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/2)
+Gap_init rate = 0.03 (1 / 35), avg. gap size = 3.00 (3 / 1)
+
+46 10.85 1.22 0.00 ChrC_C_glabrata_CBS138 440195 440276 (154250) (TATTGATC)n#Simple_repeat 1 83 (0) c_b9s251i0
+
+  ChrC_C_glabra     440195 TATTGATCTATTGATCTATTGATCTATTGATCTATTGATTTGTTAATCTA 440244
+                                                                  i i  i     
+  (TATTGATC)n#S          1 TATTGATCTATTGATCTATTGATCTATTGATCTATTGATCTATTGATCTA 50
+
+  ChrC_C_glabra     440245 TTGATTTGTTAATCTGTTAAT-TATTGATCTAT 440276
+                                i i  i    i  i  -           
+  (TATTGATC)n#S         51 TTGATCTATTGATCTATTGATCTATTGATCTAT 83
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (8/0)
+Gap_init rate = 0.01 (1 / 81), avg. gap size = 1.00 (1 / 1)
+
+22 25.17 1.41 2.86 ChrC_C_glabrata_CBS138 451395 451465 (143061) (TCT)n#Simple_repeat 1 70 (0) m_b9s252i4
+
+  ChrC_C_glabra     451395 TCCTCCTCGTCATCTTTCTTCTCCTCTTTCTTCTCCTCCTCCTCTTTCTT 451444
+                             i  i  v  v  -       i  ii       i  i  i  ii     
+  (TCT)n#Simple          1 TCTTCTTCTTCTTC-TTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTT 49
+
+  ChrC_C_glabra     451445 C-TCTACTGCTTCTTCCTTCTT 451465
+                            -   v  v      -      
+  (TCT)n#Simple         50 CTTCTTCTTCTTCTT-CTTCTT 70
+
+Matrix = Unknown
+Transitions / transversions = 2.50 (10/4)
+Gap_init rate = 0.04 (3 / 70), avg. gap size = 1.00 (3 / 3)
+
+13 18.85 2.78 0.00 ChrC_C_glabrata_CBS138 452881 452916 (141610) (AAATT)n#Simple_repeat 1 37 (0) m_b9s252i5
+
+  ChrC_C_glabra     452881 AAACTAAATTAAA-TAATTTAACTTACATCAAAATAA 452916
+                              i         -   v    v   v  i   v   
+  (AAATT)n#Simp          1 AAATTAAATTAAATTAAATTAAATTAAATTAAATTAA 37
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (2/4)
+Gap_init rate = 0.03 (1 / 35), avg. gap size = 1.00 (1 / 1)
+
+13 25.94 1.92 1.92 ChrC_C_glabrata_CBS138 455499 455550 (138976) (ATAAAT)n#Simple_repeat 1 52 (0) m_b9s252i6
+
+  ChrC_C_glabra     455499 ATAAGTTTAGATATTTCATA-AAATATAATGATAAATACAAATACAATTT 455547
+                               i v  i   - vv   -        vv       i     i  v v
+  (ATAAAT)n#Sim          1 ATAAATATAAATA-TAAATATAAATATAAATATAAATATAAATATAAATA 49
+
+  ChrC_C_glabra     455548 TAA 455550
+                              
+  (ATAAAT)n#Sim         50 TAA 52
+
+Matrix = Unknown
+Transitions / transversions = 0.57 (4/7)
+Gap_init rate = 0.04 (2 / 51), avg. gap size = 1.00 (2 / 2)
+
+13 14.26 0.00 6.06 ChrC_C_glabrata_CBS138 455809 455843 (138683) (ATTTT)n#Simple_repeat 1 33 (0) m_b9s252i7
+
+  ChrC_C_glabra     455809 ATATTATATTTATTTAATTTTATTTTTCATTTATT 455843
+                             v    -       v      -    vv      
+  (ATTTT)n#Simp          1 ATTTTAT-TTTATTTTATTTTA-TTTTATTTTATT 33
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/4)
+Gap_init rate = 0.06 (2 / 34), avg. gap size = 1.00 (2 / 2)
+
+13 11.63 4.88 4.88 ChrC_C_glabrata_CBS138 459405 459445 (135081) (ACCAACAC)n#Simple_repeat 1 41 (0) m_b9s252i8
+
+  ChrC_C_glabra     459405 ACTAATAC-CCAAC-CACCAACACACACAGACACACATACACA 459445
+                             i  i  -     -           -  -      vv     
+  (ACCAACAC)n#S          1 ACCAACACACCAACACACCAACACAC-CA-ACACACCAACACA 41
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/2)
+Gap_init rate = 0.10 (4 / 40), avg. gap size = 1.00 (4 / 4)
+
+18 13.26 0.00 0.00 ChrC_C_glabrata_CBS138 459423 459455 (135071) (ACAC)n#Simple_repeat 1 33 (0) m_b9s252i10
+
+  ChrC_C_glabra     459423 ACACACACAGACACACATACACATACACTCACA 459455
+                                    v       i     i    v    
+  (ACAC)n#Simpl          1 ACACACACACACACACACACACACACACACACA 33
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/2)
+Gap_init rate = 0.00 (0 / 32), avg. gap size = 0.0 (0 / 0)
+
+17 13.26 0.00 0.00 ChrC_C_glabrata_CBS138 459423 459455 (135071) (ACACAC)n#Simple_repeat 1 33 (0) m_b9s252i9
+
+  ChrC_C_glabra     459423 ACACACACAGACACACATACACATACACTCACA 459455
+                                    v       i     i    v    
+  (ACACAC)n#Sim          1 ACACACACACACACACACACACACACACACACA 33
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/2)
+Gap_init rate = 0.00 (0 / 32), avg. gap size = 0.0 (0 / 0)
+
+17 10.68 4.55 4.55 ChrC_C_glabrata_CBS138 459659 459702 (134824) (AACAT)n#Simple_repeat 1 44 (0) m_b9s252i11
+
+  ChrC_C_glabra     459659 AAGATCATATACACAATAA-AAAACATAACAT-ACATAACATAACA 459702
+                             v  v i   -  -    - v          -             
+  (AACAT)n#Simp          1 AACATAACATA-AC-ATAACATAACATAACATAACATAACATAACA 44
+
+Matrix = Unknown
+Transitions / transversions = 0.33 (1/3)
+Gap_init rate = 0.09 (4 / 43), avg. gap size = 1.00 (4 / 4)
+
+46 29.49 5.88 0.80 ChrC_C_glabrata_CBS138 464825 465062 (129464) (AGGAGC)n#Simple_repeat 1 250 (0) m_b9s252i12
+
+  ChrC_C_glabra     464825 AGGAG-AGCAAGCGGCAGAAGGAGCTGGAGCTCGAGAAGCAGCGGGAGCA 464873
+                                -  -i   i v  v      v     vv   v  v   i      
+  (AGGAGC)n#Sim          1 AGGAGCAG-GAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCA 49
+
+  ChrC_C_glabra     464874 GGAGGAAGAGGAGAAGAAGCAGAAGCTGCTGGAGCTTGAGC-GGA--AGA 464920
+                               v i   v  i  v  v  v  vv  v     vv    -   --  i
+  (AGGAGC)n#Sim         50 GGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGG 99
+
+  ChrC_C_glabra     464921 AGAAAGAGCAAGAGGAAGAGGAAGAGAAGAAGAAGAAGCAGAAGGAGGAA 464970
+                             v i     i   v i   v i   v  i  v  i     i  v    i
+  (AGGAGC)n#Sim        100 AGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAG 149
+
+  ChrC_C_glabra     464971 GAGGAG-AAGCGCA--AGAAAGAGCTGGA--A-GAGCAAGAGC--GA-AA 465011
+                           v     - i v   --  v i    v   -- -     i    --  -v 
+  (AGGAGC)n#Sim        150 CAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGAGCA 199
+
+  ChrC_C_glabra     465012 GAAGAAAGAACAGGAGGAAGAGGAGAAG-AGGAGGCGACAACAGGAGCAG 465060
+                            i  v i  i      v i   v  i  -    -  iiv i         
+  (AGGAGC)n#Sim        200 GGAGCAGGAGCAGGAGCAGGAGCAGGAGCAGGA-GCAGGAGCAGGAGCAG 248
+
+  ChrC_C_glabra     465061 GA 465062
+                             
+  (AGGAGC)n#Sim        249 GA 250
+
+Matrix = Unknown
+Transitions / transversions = 0.78 (25/32)
+Gap_init rate = 0.05 (12 / 237), avg. gap size = 1.33 (16 / 12)
+
+14 17.04 0.00 2.94 ChrC_C_glabrata_CBS138 474790 474824 (119702) (CAGTCT)n#Simple_repeat 1 34 (0) m_b9s252i13
+
+  ChrC_C_glabra     474790 CAGCTCTCACTCTTGGTATTAGTCTCAGTCTCAGT 474824
+                              -     v   ii  v i               
+  (CAGTCT)n#Sim          1 CAG-TCTCAGTCTCAGTCTCAGTCTCAGTCTCAGT 34
+
+Matrix = Unknown
+Transitions / transversions = 1.50 (3/2)
+Gap_init rate = 0.03 (1 / 34), avg. gap size = 1.00 (1 / 1)
+
+22 17.46 0.00 0.00 ChrC_C_glabrata_CBS138 477369 477413 (117113) (GCACTT)n#Simple_repeat 1 45 (0) m_b9s252i14
+
+  ChrC_C_glabra     477369 GCACTTGCACTTGCGGTGGCACTTGCGCTGGCACTTGCGCTGGCA 477413
+                                         iv v        i  v        i  v   
+  (GCACTT)n#Sim          1 GCACTTGCACTTGCACTTGCACTTGCACTTGCACTTGCACTTGCA 45
+
+Matrix = Unknown
+Transitions / transversions = 0.75 (3/4)
+Gap_init rate = 0.00 (0 / 44), avg. gap size = 0.0 (0 / 0)
+
+21 2.92 5.71 0.00 ChrC_C_glabrata_CBS138 478045 478079 (116447) (TGTGAGG)n#Simple_repeat 1 37 (0) m_b9s252i15
+
+  ChrC_C_glabra     478045 TGTGAGGTGTGAGGTGTGAGGTGTGA--TGGGAGGTG 478079
+                                                     --  v      
+  (TGTGAGG)n#Si          1 TGTGAGGTGTGAGGTGTGAGGTGTGAGGTGTGAGGTG 37
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/1)
+Gap_init rate = 0.03 (1 / 34), avg. gap size = 2.00 (2 / 1)
+
+12 20.34 3.45 7.14 ChrC_C_glabrata_CBS138 480648 480705 (113821) (TGTAT)n#Simple_repeat 1 56 (0) m_b9s252i16
+
+  ChrC_C_glabra     480648 TGTA-TGGAGTGATATGGCA-TGTGAGTGAATTGTATTATATTTATACTT 480695
+                               -  v v  -   v i -   - v  v        i  -  i  -  
+  (TGTAT)n#Simp          1 TGTATTGTATTG-TATTGTATTGT-ATTGTATTGTATTGTA-TTGTA-TT 46
+
+  ChrC_C_glabra     480696 GCATTGTATT 480705
+                            i        
+  (TGTAT)n#Simp         47 GTATTGTATT 56
+
+Matrix = Unknown
+Transitions / transversions = 0.80 (4/5)
+Gap_init rate = 0.11 (6 / 57), avg. gap size = 1.00 (6 / 6)
+
+11 23.96 4.55 0.00 ChrC_C_glabrata_CBS138 480682 480725 (113801) (TTATAT)n#Simple_repeat 1 46 (0) m_b9s252i17
+
+  ChrC_C_glabra     480682 TTATATTTATACTTGCA-TTGTATTTCTATAT-TATTACTATTAAT 480725
+                                      i  ii -  i     v   v -    vv    v  
+  (TTATAT)n#Sim          1 TTATATTTATATTTATATTTATATTTATATTTATATTTATATTTAT 46
+
+Matrix = Unknown
+Transitions / transversions = 0.80 (4/5)
+Gap_init rate = 0.05 (2 / 43), avg. gap size = 1.00 (2 / 2)
+
+22 27.95 1.33 1.33 ChrC_C_glabrata_CBS138 481034 481108 (113418) (TCG)n#Simple_repeat 1 75 (0) m_b9s252i18
+
+  ChrC_C_glabra     481034 TCGCCGTTCTCGTCGATAGTGGTCGTCATCGTCGTCGTCGTC-ACATCAT 481082
+                              i   iv      - v  v      i              -v i  i 
+  (TCG)n#Simple          1 TCGTCGTCGTCGTCG-TCGTCGTCGTCGTCGTCGTCGTCGTCGTCGTCGT 49
+
+  ChrC_C_glabra     481083 CTTTGTTCTCTTCGACGGCGTTGTCG 481108
+                            v i  iv  v   v  v   i    
+  (TCG)n#Simple         50 CGTCGTCGTCGTCGTCGTCGTCGTCG 75
+
+Matrix = Unknown
+Transitions / transversions = 0.89 (8/9)
+Gap_init rate = 0.03 (2 / 74), avg. gap size = 1.00 (2 / 2)
+
+39 21.82 3.05 3.85 ChrC_C_glabrata_CBS138 482394 482524 (112002) (ACAAGT)n#Simple_repeat 1 130 (0) m_b9s252i19
+
+  ChrC_C_glabra     482394 ACAACTCCCAGCACAGAGCAC-AGTAC-AGTAACAAGTAC-AGAACAAGT 482440
+                               v v v  i   -  i  -     -   -        -  v      
+  (ACAAGT)n#Sim          1 ACAAGTACAAGTACA-AGTACAAGTACAAGT-ACAAGTACAAGTACAAGT 48
+
+  ChrC_C_glabra     482441 AC-AGTAACAAGTACAAGGACAATTGCAAGACCAAGTTGCAAGACCAAGT 482489
+                             -   -           v    v i    vv    - i    vv    -
+  (ACAAGT)n#Sim         49 ACAAGT-ACAAGTACAAGTACAAGTACAAGTACAAG-TACAAGTACAAG- 95
+
+  ChrC_C_glabra     482490 TGCAAGAACAACGACTACAACAAGTACTACTACAA 482524
+                            i    v    vv  v vv        v v     
+  (ACAAGT)n#Sim         96 TACAAGTACAAGTACAAGTACAAGTACAAGTACAA 130
+
+Matrix = Unknown
+Transitions / transversions = 0.28 (5/18)
+Gap_init rate = 0.07 (9 / 130), avg. gap size = 1.00 (9 / 9)
+
+12 16.93 0.00 0.00 ChrC_C_glabrata_CBS138 492897 492923 (101603) (ATAAC)n#Simple_repeat 1 27 (0) m_b10s252i0
+
+  ChrC_C_glabra     492897 ATAACGCAACAAAACATGACATAACAT 492923
+                                ii    v     i         
+  (ATAAC)n#Simp          1 ATAACATAACATAACATAACATAACAT 27
+
+Matrix = Unknown
+Transitions / transversions = 3.00 (3/1)
+Gap_init rate = 0.00 (0 / 26), avg. gap size = 0.0 (0 / 0)
+
+12 24.94 1.56 6.56 ChrC_C_glabrata_CBS138 494623 494686 (99840) (AACAAT)n#Simple_repeat 1 61 (0) m_b10s252i1
+
+  ChrC_C_glabra     494623 AACAAAAACAATAACAAACAGACATAACTGCATTAATATATATATAA-AA 494671
+                                v           vv v -     vii vi    - i -    -  
+  (AACAAT)n#Sim          1 AACAATAACAATAACAATAACA-ATAACAATAACAATA-ACA-ATAACAA 47
+
+  ChrC_C_glabra     494672 TAAAAAATAATAATA 494686
+                            -  v     i    
+  (AACAAT)n#Sim         48 T-AACAATAACAATA 61
+
+Matrix = Unknown
+Transitions / transversions = 0.71 (5/7)
+Gap_init rate = 0.08 (5 / 63), avg. gap size = 1.00 (5 / 5)
+
+12 24.39 0.00 7.69 ChrC_C_glabrata_CBS138 501041 501096 (93430) (ATAAA)n#Simple_repeat 1 52 (0) m_b10s252i2
+
+  ChrC_C_glabra     501041 ATATAATAGTAATAGTAATAAAATGCCCAAAAATAAAATTAAATTAAAGA 501090
+                              v    -v    -v        ivvvv         -    v    - 
+  (ATAAA)n#Simp          1 ATAAAATA-AAATA-AAATAAAATAAAATAAAATAAAA-TAAAATAAA-A 46
+
+  ChrC_C_glabra     501091 TTAAAT 501096
+                            v    
+  (ATAAA)n#Simp         47 TAAAAT 52
+
+Matrix = Unknown
+Transitions / transversions = 0.11 (1/9)
+Gap_init rate = 0.07 (4 / 55), avg. gap size = 1.00 (4 / 4)
+
+85 0.00 0.00 0.00 ChrC_C_glabrata_CBS138 503448 503522 (91004) (ATTTCCTTG)n#Simple_repeat 1 75 (0) c_b10s251i0
+
+  ChrC_C_glabra     503448 ATTTCCTTGATTTCCTTGATTTCCTTGATTTCCTTGATTTCCTTGATTTC 503497
+                                                                             
+  (ATTTCCTTG)n#          1 ATTTCCTTGATTTCCTTGATTTCCTTGATTTCCTTGATTTCCTTGATTTC 50
+
+  ChrC_C_glabra     503498 CTTGATTTCCTTGATTTCCTTGATT 503522
+                                                    
+  (ATTTCCTTG)n#         51 CTTGATTTCCTTGATTTCCTTGATT 75
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.00 (0 / 74), avg. gap size = 0.0 (0 / 0)
+
+26 5.17 2.38 2.38 ChrC_C_glabrata_CBS138 505482 505523 (89003) (AAAATGC)n#Simple_repeat 1 42 (0) c_b10s251i1
+
+  ChrC_C_glabra     505482 AAAATGCAAAATGCAAAATGCGAAAA-GCGAAATGCTAAATGC 505523
+                                                -    -  i      v      
+  (AAAATGC)n#Si          1 AAAATGCAAAATGCAAAATGC-AAAATGCAAAATGCAAAATGC 42
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/1)
+Gap_init rate = 0.05 (2 / 41), avg. gap size = 1.00 (2 / 2)
+
+13 23.93 0.00 8.62 ChrC_C_glabrata_CBS138 505658 505720 (88806) (TCGTTT)n#Simple_repeat 1 58 (0) m_b10s252i3
+
+  ChrC_C_glabra     505658 TCGTTTTCGAGATTTCCCTGTAGTATTTGTTTTTGTTTTTGGTTTGTGTC 505707
+                                   -- v    vi v v  v  i     i -    v    vi  -
+  (TCGTTT)n#Sim          1 TCGTTTTC--GTTTTCGTTTTCGTTTTCGTTTTCG-TTTTCGTTTTCGT- 46
+
+  ChrC_C_glabra     505708 TTTCGTGTTTCGT 505720
+                                 -      
+  (TCGTTT)n#Sim         47 TTTCGT-TTTCGT 58
+
+Matrix = Unknown
+Transitions / transversions = 0.57 (4/7)
+Gap_init rate = 0.08 (5 / 62), avg. gap size = 1.00 (5 / 5)
+
+16 12.74 0.00 5.56 ChrC_C_glabrata_CBS138 505680 505717 (88809) (GTTTTT)n#Simple_repeat 1 36 (0) m_b10s252i4
+
+  ChrC_C_glabra     505680 GTATTTGTTTTTGTTTTTGGTTTGTGTCTTTCGTGTTT 505717
+                             v               -    v   -   i  v   
+  (GTTTTT)n#Sim          1 GTTTTTGTTTTTGTTTTT-GTTTTTGT-TTTTGTTTTT 36
+
+Matrix = Unknown
+Transitions / transversions = 0.33 (1/3)
+Gap_init rate = 0.05 (2 / 37), avg. gap size = 1.00 (2 / 2)
+
+54 0.00 0.00 0.00 ChrC_C_glabrata_CBS138 506133 506181 (88345) (AGAGACCT)n#Simple_repeat 1 49 (0) c_b10s251i2
+
+  ChrC_C_glabra     506133 AGAGACCTAGAGACCTAGAGACCTAGAGACCTAGAGACCTAGAGACCTA 506181
+                                                                            
+  (AGAGACCT)n#S          1 AGAGACCTAGAGACCTAGAGACCTAGAGACCTAGAGACCTAGAGACCTA 49
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.00 (0 / 48), avg. gap size = 0.0 (0 / 0)
+
+13 18.22 0.00 0.00 ChrC_C_glabrata_CBS138 506379 506409 (88117) (GAAGCA)n#Simple_repeat 1 31 (0) m_b10s252i5
+
+  ChrC_C_glabra     506379 GAAGAGGCAGAAGAAGCAGAAGCAGAAGAAG 506409
+                               vi v  v                 v  
+  (GAAGCA)n#Sim          1 GAAGCAGAAGCAGAAGCAGAAGCAGAAGCAG 31
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.00 (0 / 30), avg. gap size = 0.0 (0 / 0)
+
+12 23.13 2.04 4.17 ChrC_C_glabrata_CBS138 509062 509110 (85416) (TTAT)n#Simple_repeat 1 48 (0) m_b10s252i6
+
+  ChrC_C_glabra     509062 TTATTTATTTTATTGTATCT-TTAAATTATATATTCCTGTCATTATTTAT 509110
+                                  -      -   i -  v v    v    iv v vv        
+  (TTAT)n#Simpl          1 TTATTTA-TTTATT-TATTTATTTATTTATTTATTTATTTATTTATTTAT 48
+
+Matrix = Unknown
+Transitions / transversions = 0.29 (2/7)
+Gap_init rate = 0.06 (3 / 48), avg. gap size = 1.00 (3 / 3)
+
+15 23.65 1.67 5.17 ChrC_C_glabrata_CBS138 521295 521354 (73172) (TAA)n#Simple_repeat 1 58 (0) m_b10s252i7
+
+  ChrC_C_glabra     521295 TACTAATAATAGATAATAAAAACAAAGAGTGAGAA-AATAATAAAAATAT 521343
+                             v        -       v  -v  v i i v  -        v    v
+  (TAA)n#Simple          1 TAATAATAATA-ATAATAATAA-TAATAATAATAATAATAATAATAATAA 48
+
+  ChrC_C_glabra     521344 TCTTTAATAAT 521354
+                            -vv       
+  (TAA)n#Simple         49 T-AATAATAAT 58
+
+Matrix = Unknown
+Transitions / transversions = 0.22 (2/9)
+Gap_init rate = 0.07 (4 / 59), avg. gap size = 1.00 (4 / 4)
+
+18 21.84 0.00 0.00 ChrC_C_glabrata_CBS138 521456 521492 (73034) (A)n#Simple_repeat 1 37 (0) m_b10s252i8
+
+  ChrC_C_glabra     521456 AATAAAAAAAAAAAGAGACAAAAAAAGAAATAATAAA 521492
+                             v           i i v       i   v  v   
+  (A)n#Simple_r          1 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 37
+
+Matrix = Unknown
+Transitions / transversions = 0.75 (3/4)
+Gap_init rate = 0.00 (0 / 36), avg. gap size = 0.0 (0 / 0)
+
+27 0.00 2.94 2.94 ChrC_C_glabrata_CBS138 522914 522947 (71579) (CTTCCCT)n#Simple_repeat 1 34 (0) c_b10s251i3
+
+  ChrC_C_glabra     522914 CTTCCCTCTTCCCTACTTCCCTCTTCCCT-TTCCC 522947
+                                         -              -     
+  (CTTCCCT)n#Si          1 CTTCCCTCTTCCCT-CTTCCCTCTTCCCTCTTCCC 34
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (0/0)
+Gap_init rate = 0.06 (2 / 33), avg. gap size = 1.00 (2 / 2)
+
+28 24.52 0.00 0.00 ChrC_C_glabrata_CBS138 523055 523126 (71400) (TGGTCC)n#Simple_repeat 1 72 (0) m_b10s252i9
+
+  ChrC_C_glabra     523055 TGGTTGTGGTAGTGGTCGTAGTACTGGTACTGGTACTGGTCTTGGTCTTG 523104
+                               iv    vv     v i  v     v     v      i     i  
+  (TGGTCC)n#Sim          1 TGGTCCTGGTCCTGGTCCTGGTCCTGGTCCTGGTCCTGGTCCTGGTCCTG 50
+
+  ChrC_C_glabra     523105 GTCCCAGTCCTAGTCCTCGTCC 523126
+                               ii     i     v    
+  (TGGTCC)n#Sim         51 GTCCTGGTCCTGGTCCTGGTCC 72
+
+Matrix = Unknown
+Transitions / transversions = 0.88 (7/8)
+Gap_init rate = 0.00 (0 / 71), avg. gap size = 0.0 (0 / 0)
+
+354 20.90 8.32 1.27 ChrC_C_glabrata_CBS138 523679 524928 (69598) (TTTATAT)n#Simple_repeat 1 1337 (0) m_b10s252i10
+
+  ChrC_C_glabra     523679 TTTGTATTTTATA--TCATATTTTATA--TTATA-TTT-TATTTTGTATT 523722
+                              i         -- i          --     -   -      i    
+  (TTTATAT)n#Si          1 TTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATT 50
+
+  ChrC_C_glabra     523723 TTACATTTTATA--TTATA-TCTATA-TTTGTAATTTACATCTT-TATTT 523767
+                              i        --     - i    -   i  v    i  i  -     
+  (TTTATAT)n#Si         51 TTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTT 100
+
+  ChrC_C_glabra     523768 TATA-TCTGTATTTTGCA-TCCGTATTTTGCA-TCCGTATTTTACATTTT 523814
+                               - i i      ii - iii      ii - iii       i     
+  (TTTATAT)n#Si        101 TATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTT 150
+
+  ChrC_C_glabra     523815 -CA-TTTATGTTTTAAATATTATATTTTACATTTTTTTTTTTAT-TTTTA 523861
+                           -i -     i     v  v          i     v v      -     
+  (TTTATAT)n#Si        151 ATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTA 200
+
+  ChrC_C_glabra     523862 TATATTATTTTTATTATATTTTATA-TTTGTAATTTACA-TCTGTA-TTT 523908
+                              v   - v  -            -   i  v    i - i i  -   
+  (TTTATAT)n#Si        201 TATTTTA-TATT-TTATATTTTATATTTTATATTTTATATTTTATATTTT 248
+
+  ChrC_C_glabra     523909 ACA-TCTGTATTCTA-AATCTATATTTTCT-GTTT-TATTTTACGTTTT- 523953
+                            i - i i    i  - v i        v -v   -       ii    -
+  (TTTATAT)n#Si        249 ATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTA 298
+
+  ChrC_C_glabra     523954 CA-TTTATGTTTTATATATTATATTTTACA-TCT-GATTCTACA-TCTAT 523999
+                           i -     i        v          i - i -v   i  i - i   
+  (TTTATAT)n#Si        299 TATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTAT 348
+
+  ChrC_C_glabra     524000 ATTTTATATTTTACATTTT-CA-TTTATGTTTTA-ATATTATATTCTATA 524046
+                                        i     -i -     i     -  v       i    
+  (TTTATAT)n#Si        349 ATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATA 398
+
+  ChrC_C_glabra     524047 --TCATATTTTGTATTTTATATATTACTTTTATTATATTTTATATTAAAC 524094
+                           -- i       i          v   - v  -              vv i
+  (TTTATAT)n#Si        399 TTTTATATTTTATATTTTATATTTTA-TATT-TTATATTTTATATTTTAT 446
+
+  ChrC_C_glabra     524095 ATCTT-TATTTTTTA-TTTGTACTTTACCTCTTTTTTGTATTTTATATAA 524142
+                             i  -      v  -   i  i    -- v    v i v  v   v v 
+  (TTTATAT)n#Si        447 ATTTTATATTTTATATTTTATATTTTA--TATTTTATATTTTATATTTTA 494
+
+  ChrC_C_glabra     524143 TATTTTATA-TTAGTATTTTACA-TTTGTA-TTTATATTTTACA-CCTA- 524187
+                                    -  vi       i -   i  -           i -ii  -
+  (TTTATAT)n#Si        495 TATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTAT 544
+
+  ChrC_C_glabra     524188 ATTTTATATTTTTATATATTTGTAATTTACA-TCTGTA-TTTACA-TCT- 524233
+                                   -        -   i  v    i - i i  -    i - i -
+  (TTTATAT)n#Si        545 ATTTTATA-TTTTATAT-TTTATATTTTATATTTTATATTTTATATTTTA 592
+
+  ChrC_C_glabra     524234 GATTCTACA-TCTGTATTTTATA--TTATATTTTATA--TTATATTTTAC 524278
+                           v   i  i - i i         --            --          i
+  (TTTATAT)n#Si        593 TATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTAT 642
+
+  ChrC_C_glabra     524279 A-TCTGTAATTTATA--TTATATTTTACA-TCT-GATTCTACA-TCTATA 524322
+                            - i i  v      --          i - i -v   i  i - i    
+  (TTTATAT)n#Si        643 ATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATA 692
+
+  ChrC_C_glabra     524323 TTTTATATTTTACATTTT-CA-TTTATGTTTTA-ATATTATATTTTACA- 524368
+                                       i     -i -     i     -  v          i -
+  (TTTATAT)n#Si        693 TTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATAT 742
+
+  ChrC_C_glabra     524369 TTT-T-TTTT-TATTTTACA-TCTAGATTTTAGATTTTAGA-TTTCTATA 524413
+                              - -    -       i - i  v      v      v -   v   v
+  (TTTATAT)n#Si        743 TTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATT 792
+
+  ChrC_C_glabra     524414 TTATATTTTATA--TTATGTTTTATATTTAACATCTT-TATTTTATA-TT 524459
+                                       --    i          v i  i  -         -  
+  (TTTATAT)n#Si        793 TTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTT 842
+
+  ChrC_C_glabra     524460 TGTACTTTA-CCTCT-T-TTTTGTATTTTATATATTATATTTTATA--TT 524504
+                            i  i    -vi i - -    i          v            --  
+  (TTTATAT)n#Si        843 TATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTT 892
+
+  ChrC_C_glabra     524505 ACATTGCACA-TCTATATTTCA-CCTCTACATTTTATATTTTACATATT- 524551
+                            i   vi i - i       i -vi i  i             i  v  -
+  (TTTATAT)n#Si        893 ATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTA 942
+
+  ChrC_C_glabra     524552 T-TGTTATATTTTATA-TCTATATTTTGCATCTT-TATTTTACATCTT-T 524597
+                            - v            - i        ii  i  -       i  i  - 
+  (TTTATAT)n#Si        943 TATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTAT 992
+
+  ChrC_C_glabra     524598 ATTTTACA-TCTATATTTTACA-TCCATATATTACA-TCCATATTTTATA 524644
+                                 i - i         i - ii    v   i - ii          
+  (TTTATAT)n#Si        993 ATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATA 1042
+
+  ChrC_C_glabra     524645 -CCTATA-TTTCT-TTTTGTATTTCTATATTTTACA-TCTGTATTTTAT- 524689
+                           -ii    -   v -    i     -         i - i i        -
+  (TTTATAT)n#Si       1043 TTTTATATTTTATATTTTATATTT-TATATTTTATATTTTATATTTTATA 1091
+
+  ChrC_C_glabra     524690 TTTTATA-TTTACATCTGTACTTATTTCATA-TCCATATTTTATATTTTT 524737
+                                  -    i  - v  --     i   - ii          -    
+  (TTTATAT)n#Si       1092 TTTTATATTTTATAT-TTTA--TATTTTATATTTTATATTTTATA-TTTT 1137
+
+  ChrC_C_glabra     524738 ACTCATTCAAATTTT-TATTATCTGTAATTTACA-TCTATATTTTACATC 524785
+                            - vv  i v     -    - - i  v    i - i         i  -
+  (TTTATAT)n#Si       1138 A-TATTTTATATTTTATATT-T-TATATTTTATATTTTATATTTTATAT- 1183
+
+  ChrC_C_glabra     524786 TTTTTATATTTTATATTATATTTAATA-TCCATATTTAACA-TCCATGTT 524833
+                              v   v  v   v        v   - ii      v i - ii  i  
+  (TTTATAT)n#Si       1184 TTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATT 1233
+
+  ChrC_C_glabra     524834 TAACA-TCCATGTTTAACA-TCCCTATTTTACA-TCCATATTTTACA-TC 524879
+                            v i - ii  i   v i - iiv       i - ii        i - i
+  (TTTATAT)n#Si       1234 TTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTT 1283
+
+  ChrC_C_glabra     524880 CGTATTTTACA-TCCGTATTTTATA-ATTACA-TCTGTA-TTTAT-TTTT 524924
+                           ii       i - iii         -v   i - i i  -     -    
+  (TTTATAT)n#Si       1284 TATATTTTATATTTTATATTTTATATTTTATATTTTATATTTTATATTTT 1333
+
+  ChrC_C_glabra     524925 GTAT 524928
+                           i   
+  (TTTATAT)n#Si       1334 ATAT 1337
+
+Matrix = Unknown
+Transitions / transversions = 2.62 (157/60)
+Gap_init rate = 0.09 (111 / 1249), avg. gap size = 1.09 (121 / 111)
+
+26 7.35 2.22 2.22 ChrC_C_glabrata_CBS138 528064 528108 (66418) (AAG)n#Simple_repeat 1 45 (0) m_b10s252i11
+
+  ChrC_C_glabra     528064 AAGAAGAAGAAGAAGAGCAAGAAAAAGAA-AAGAAGAAGCAAGAAG 528108
+                                           iv     i     -         -      
+  (AAG)n#Simple          1 AAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAG-AAGAAG 45
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (2/1)
+Gap_init rate = 0.05 (2 / 44), avg. gap size = 1.00 (2 / 2)
+
+11 27.90 0.00 5.56 ChrC_C_glabrata_CBS138 528290 528346 (66180) (AATATT)n#Simple_repeat 1 54 (0) m_b10s252i12
+
+  ChrC_C_glabra     528290 AATAATAATTTGAAAGTTAATACTATAGCAGTAACTTTAATATTATTAAT 528339
+                               v    v v  vi      - -  ii v   iv         v -  
+  (AATATT)n#Sim          1 AATATTAATATTAATATTAATA-T-TAATATTAATATTAATATTAAT-AT 47
+
+  ChrC_C_glabra     528340 TAATTTT 528346
+                               v  
+  (AATATT)n#Sim         48 TAATATT 54
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (4/8)
+Gap_init rate = 0.05 (3 / 56), avg. gap size = 1.00 (3 / 3)
+
+25 10.80 3.92 0.00 ChrC_C_glabrata_CBS138 548344 548367 (46159) (TTGTA)n#Simple_repeat 1 27 (26) m_b11s252i0
+
+  ChrC_C_glabra     548344 TTGTATTGTATTGCACTGTATTG--C 548367
+                                        i i       --i
+  (TTGTA)n#Simp          1 TTGTATTGTATTGTATTGTATTGTAT 26
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (3/0)
+Gap_init rate = 0.04 (1 / 23), avg. gap size = 2.00 (2 / 1)
+
+155 2.07 0.00 0.00 ChrC_C_glabrata_CBS138 548368 548515 (46011) (ATTAT)n#Simple_repeat 1 148 (0) c_b11s251i0
+
+  ChrC_C_glabra     548368 ATTATATTATATTATATTATATTATATTATATTATATTATATTATATTAT 548417
+                                                                             
+  (ATTAT)n#Simp          1 ATTATATTATATTATATTATATTATATTATATTATATTATATTATATTAT 50
+
+  ChrC_C_glabra     548418 ATTATATTATATTATGTTATATTATATTATATTATATTATATTATATTAT 548467
+                                          i                                  
+  (ATTAT)n#Simp         51 ATTATATTATATTATATTATATTATATTATATTATATTATATTATATTAT 100
+
+  ChrC_C_glabra     548468 ATTATGTTATATTATATTATATTATATTATATTATGTTATATTATATT 548515
+                                i                             i            
+  (ATTAT)n#Simp        101 ATTATATTATATTATATTATATTATATTATATTATATTATATTATATT 148
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (3/0)
+Gap_init rate = 0.00 (0 / 147), avg. gap size = 0.0 (0 / 0)
+
+25 10.80 3.92 0.00 ChrC_C_glabrata_CBS138 548516 548541 (45985) (TTGTA)n#Simple_repeat 28 54 (-1) m_b11s252i0
+
+  ChrC_C_glabra     548516 GTAATTTATTGTATTGTATTGTATTG 548541
+                              v v                    
+  (TTGTA)n#Simp         28 GTATTGTATTGTATTGTATTGTATTG 53
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/2)
+Gap_init rate = 0.00 (0 / 25), avg. gap size = 0.0 (0 / 0)
+
+14 17.16 0.00 2.94 ChrC_C_glabrata_CBS138 555885 555919 (38607) (TATTA)n#Simple_repeat 1 34 (0) m_b11s252i1
+
+  ChrC_C_glabra     555885 TATTCTATTTATATTATTTTATAGAATATTTTATT 555919
+                               v  -         v     vv     v    
+  (TATTA)n#Simp          1 TATTATA-TTATATTATATTATATTATATTATATT 34
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/5)
+Gap_init rate = 0.03 (1 / 34), avg. gap size = 1.00 (1 / 1)
+
+15 27.58 0.00 0.00 ChrC_C_glabrata_CBS138 558295 558333 (36193) (TG)n#Simple_repeat 1 39 (0) m_b11s252i2
+
+  ChrC_C_glabra     558295 TGTGTCTCTCTGTGTATATCTGTATGTCTGTGTGTCTGT 558333
+                                v v v     i i v   i   v       v   
+  (TG)n#Simple_          1 TGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGTGT 39
+
+Matrix = Unknown
+Transitions / transversions = 0.50 (3/6)
+Gap_init rate = 0.00 (0 / 38), avg. gap size = 0.0 (0 / 0)
+
+16 14.50 5.26 0.00 ChrC_C_glabrata_CBS138 558297 558334 (36192) (TGTC)n#Simple_repeat 1 40 (0) m_b11s252i3
+
+  ChrC_C_glabra     558297 TGTCTCTCTG--TGTATATCTGTATGTCTGTGTGTCTGTC 558334
+                                v    --   v i     v       v        
+  (TGTC)n#Simpl          1 TGTCTGTCTGTCTGTCTGTCTGTCTGTCTGTCTGTCTGTC 40
+
+Matrix = Unknown
+Transitions / transversions = 0.25 (1/4)
+Gap_init rate = 0.03 (1 / 37), avg. gap size = 2.00 (2 / 1)
+
+19 5.61 4.88 4.88 ChrC_C_glabrata_CBS138 567919 567959 (26567) (CTTAT)n#Simple_repeat 1 41 (0) m_b11s252i4
+
+  ChrC_C_glabra     567919 CTTATCTTATCTTATCTTTATCTTATCGT-T-TGATCCTTATC 567959
+                                           -          v - - v  -      
+  (CTTAT)n#Simp          1 CTTATCTTATCTTATC-TTATCTTATCTTATCTTAT-CTTATC 41
+
+Matrix = Unknown
+Transitions / transversions = 0.00 (0/2)
+Gap_init rate = 0.10 (4 / 40), avg. gap size = 1.00 (4 / 4)
+
+23 6.99 0.00 0.00 ChrC_C_glabrata_CBS138 586094 586123 (8403) (AT)n#Simple_repeat 1 30 (0) m_b11s252i5
+
+  ChrC_C_glabra     586094 ATATATATATATATATATATATACATTTAT 586123
+                                                  i  v   
+  (AT)n#Simple_          1 ATATATATATATATATATATATATATATAT 30
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (1/1)
+Gap_init rate = 0.00 (0 / 29), avg. gap size = 0.0 (0 / 0)
+
+51 19.23 0.00 0.00 ChrC_C_glabrata_CBS138 586959 587051 (7475) (A)n#Simple_repeat 1 93 (0) m_b11s252i6
+
+  ChrC_C_glabra     586959 AAGAAAAAAAAAAAAAAAACAAAAAAAAAAGAAAAGAAAGAAAAGAAAGA 587008
+                             i                v          i    i   i    i   i 
+  (A)n#Simple_r          1 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 50
+
+  ChrC_C_glabra     587009 AAAGAAAGAAAAGAAAGAAAAGAAAGAAAAGAAAGAAAAAAAA 587051
+                              i   i    i   i    i   i    i   i        
+  (A)n#Simple_r         51 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 93
+
+Matrix = Unknown
+Transitions / transversions = 14.00 (14/1)
+Gap_init rate = 0.00 (0 / 92), avg. gap size = 0.0 (0 / 0)
+
+13 24.62 2.33 0.00 ChrC_C_glabrata_CBS138 587167 587209 (7317) (ATTCTGT)n#Simple_repeat 1 44 (0) m_b11s252i7
+
+  ChrC_C_glabra     587167 ATT-TGCATACTGTAATATGTATTTTGTTTTCTTTATTGTGAAT 587209
+                              -  i  v     v v      i   v    v    v  v  
+  (ATTCTGT)n#Si          1 ATTCTGTATTCTGTATTCTGTATTCTGTATTCTGTATTCTGTAT 44
+
+Matrix = Unknown
+Transitions / transversions = 0.29 (2/7)
+Gap_init rate = 0.02 (1 / 42), avg. gap size = 1.00 (1 / 1)
+
+12 33.05 0.00 1.75 ChrC_C_glabrata_CBS138 587585 587642 (6884) (TAAAA)n#Simple_repeat 1 57 (0) m_b11s252i8
+
+  ChrC_C_glabra     587585 TAAAGGAAAGAAAAAGAAAAAAAAAAAAAACTGAAATTGACTCATAAAAT 587634
+                               iv   iv    v    v    v    - i    vi v v v v  v
+  (TAAAA)n#Simp          1 TAAAATAAAATAAAATAAAATAAAATAAAA-TAAAATAAAATAAAATAAA 49
+
+  ChrC_C_glabra     587635 ATAAAATA 587642
+                                   
+  (TAAAA)n#Simp         50 ATAAAATA 57
+
+Matrix = Unknown
+Transitions / transversions = 0.36 (4/11)
+Gap_init rate = 0.02 (1 / 57), avg. gap size = 1.00 (1 / 1)
+
+13 12.51 0.00 3.57 ChrC_C_glabrata_CBS138 587586 587614 (6912) (AAAGA)n#Simple_repeat 1 28 (0) m_b11s252i9
+
+  ChrC_C_glabra     587586 AAAGGAAAGAAAAAGAAAAAAAAAAAAAA 587614
+                               i    -         i    i    
+  (AAAGA)n#Simp          1 AAAGAAAAG-AAAAGAAAAGAAAAGAAAA 28
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (3/0)
+Gap_init rate = 0.04 (1 / 28), avg. gap size = 1.00 (1 / 1)
+
+17 9.12 0.00 0.00 ChrC_C_glabrata_CBS138 587591 587614 (6912) (A)n#Simple_repeat 1 24 (0) m_b11s252i10
+
+  ChrC_C_glabra     587591 AAAGAAAAAGAAAAAAAAAAAAAA 587614
+                              i     i              
+  (A)n#Simple_r          1 AAAAAAAAAAAAAAAAAAAAAAAA 24
+
+Matrix = Unknown
+Transitions / transversions = 1.00 (2/0)
+Gap_init rate = 0.00 (0 / 23), avg. gap size = 0.0 (0 / 0)
+
+16 27.31 1.59 1.59 ChrC_C_glabrata_CBS138 587596 587658 (6868) (AAAATAT)n#Simple_repeat 1 63 (0) m_b11s252i11
+
+  ChrC_C_glabra     587596 AAAAGAAAAAAAAAAAAAACTGAAAT-TGACTCATAAAATATAAAATATG 587644
+                               v v    v v    vv i    - i vvi                -
+  (AAAATAT)n#Si          1 AAAATATAAAATATAAAATATAAAATATAAAATATAAAATATAAAATAT- 49
+
+  ChrC_C_glabra     587645 AAAATGGTAAATAT 587658
+                                ivv      
+  (AAAATAT)n#Si         50 AAAATATAAAATAT 63
+
+Matrix = Unknown
+Transitions / transversions = 0.40 (4/10)
+Gap_init rate = 0.03 (2 / 62), avg. gap size = 1.00 (2 / 2)
+
+13 12.12 0.00 3.57 ChrC_C_glabrata_CBS138 588295 588323 (6203) (TTTTC)n#Simple_repeat 1 28 (0) m_b11s252i12
+
+  ChrC_C_glabra     588295 TTTTCTTTTCTTTCCTTTTTTTATTGTTT 588323
+                                        i     i  -  v   
+  (TTTTC)n#Simp          1 TTTTCTTTTCTTTTCTTTTCTT-TTCTTT 28
+
+Matrix = Unknown
+Transitions / transversions = 2.00 (2/1)
+Gap_init rate = 0.04 (1 / 28), avg. gap size = 1.00 (1 / 1)
+
+12 24.08 0.00 0.00 ChrC_C_glabrata_CBS138 593487 593520 (1006) (AATAA)n#Simple_repeat 1 34 (0) m_b11s252i13
+
+  ChrC_C_glabra     593487 AAAAAAATAAAGTAAAAAAATATTACACAAAATA 593520
+                             v        i     v  v  v v i      
+  (AATAA)n#Simp          1 AATAAAATAAAATAAAATAAAATAAAATAAAATA 34
+
+Matrix = Unknown
+Transitions / transversions = 0.40 (2/5)
+Gap_init rate = 0.00 (0 / 33), avg. gap size = 0.0 (0 / 0)
+

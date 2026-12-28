@@ -164,7 +164,6 @@ input/
 output/
 results/
 data/
-cglab_out/
 
 # Test and temporary files
 test/
